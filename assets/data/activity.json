@@ -1,0 +1,8002 @@
+[
+{
+"id": "act-0069",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": -1066.0,
+"currency": "USD",
+"date": "2026-12-12T05:41"
+},
+{
+"id": "act-0517",
+"merchant": "Harare City Council",
+"note": "Transfer received",
+"amount": -53.74,
+"currency": "USD",
+"date": "2026-12-12T03:39"
+},
+{
+"id": "act-0968",
+"merchant": "ZESA Prepaid",
+"note": "Refund",
+"amount": -391.71,
+"currency": "USD",
+"date": "2026-12-12T01:01"
+},
+{
+"id": "act-0707",
+"merchant": "Rainbow Towers",
+"note": "Cash withdrawal",
+"amount": -1730.05,
+"currency": "USD",
+"date": "2026-12-11T23:03"
+},
+{
+"id": "act-0528",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": -2064.62,
+"currency": "USD",
+"date": "2026-12-11T22:57"
+},
+{
+"id": "act-0019",
+"merchant": "DStv Zimbabwe",
+"note": "Cash withdrawal",
+"amount": -1141.21,
+"currency": "USD",
+"date": "2026-12-11T06:14"
+},
+{
+"id": "act-0536",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -404.12,
+"currency": "USD",
+"date": "2026-12-11T01:33"
+},
+{
+"id": "act-0727",
+"merchant": "TelOne",
+"note": "Refund",
+"amount": -1193.62,
+"currency": "USD",
+"date": "2026-12-10T18:44"
+},
+{
+"id": "act-0321",
+"merchant": "TelOne",
+"note": "Refund",
+"amount": -1787.2,
+"currency": "USD",
+"date": "2026-12-10T14:25"
+},
+{
+"id": "act-0075",
+"merchant": "Baker's Inn",
+"note": "Refund",
+"amount": -641.09,
+"currency": "USD",
+"date": "2026-12-10T11:03"
+},
+{
+"id": "act-0693",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": 1277.77,
+"currency": "USD",
+"date": "2026-12-10T02:28"
+},
+{
+"id": "act-0711",
+"merchant": "National Railways of Zimbabwe",
+"note": "Wallet top-up",
+"amount": -677.32,
+"currency": "USD",
+"date": "2026-12-09T22:24"
+},
+{
+"id": "act-0658",
+"merchant": "Fuel Depot",
+"note": "Transfer received",
+"amount": -440.31,
+"currency": "USD",
+"date": "2026-12-09T20:20"
+},
+{
+"id": "act-0047",
+"merchant": "Zimnat Insurance",
+"note": "Bill payment",
+"amount": 1604.97,
+"currency": "USD",
+"date": "2026-12-09T16:18"
+},
+{
+"id": "act-0835",
+"merchant": "Zimpost",
+"note": "Bill payment",
+"amount": -1220.36,
+"currency": "USD",
+"date": "2026-12-09T12:56"
+},
+{
+"id": "act-0567",
+"merchant": "DStv Zimbabwe",
+"note": "Online purchase",
+"amount": -1698.54,
+"currency": "USD",
+"date": "2026-12-09T11:46"
+},
+{
+"id": "act-0597",
+"merchant": "Rainbow Towers",
+"note": "Wallet top-up",
+"amount": -540.19,
+"currency": "USD",
+"date": "2026-12-09T04:41"
+},
+{
+"id": "act-0485",
+"merchant": "Shoprite Harare",
+"note": "Refund",
+"amount": 1668.58,
+"currency": "USD",
+"date": "2026-12-09T02:39"
+},
+{
+"id": "act-0429",
+"merchant": "OK Supermarket",
+"note": "Transfer received",
+"amount": -2270.41,
+"currency": "USD",
+"date": "2026-12-09T02:29"
+},
+{
+"id": "act-0052",
+"merchant": "Fuel Depot",
+"note": "Transfer sent",
+"amount": -1447.69,
+"currency": "USD",
+"date": "2026-12-09T01:53"
+},
+{
+"id": "act-0685",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": -1041.64,
+"currency": "USD",
+"date": "2026-12-08T18:18"
+},
+{
+"id": "act-0332",
+"merchant": "City Parking",
+"note": "Transfer received",
+"amount": -865.59,
+"currency": "USD",
+"date": "2026-12-08T11:44"
+},
+{
+"id": "act-0818",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": -2281.59,
+"currency": "USD",
+"date": "2026-12-08T11:20"
+},
+{
+"id": "act-0742",
+"merchant": "Steward Bank Transfer",
+"note": "Refund",
+"amount": -828.96,
+"currency": "USD",
+"date": "2026-12-08T08:17"
+},
+{
+"id": "act-0169",
+"merchant": "Zimnat Insurance",
+"note": "Wallet top-up",
+"amount": 238.22,
+"currency": "USD",
+"date": "2026-12-07T14:44"
+},
+{
+"id": "act-0350",
+"merchant": "Steward Bank Transfer",
+"note": "Wallet top-up",
+"amount": 1613.48,
+"currency": "USD",
+"date": "2026-12-07T00:45"
+},
+{
+"id": "act-0376",
+"merchant": "Rainbow Towers",
+"note": "Transfer sent",
+"amount": 1405.9,
+"currency": "USD",
+"date": "2026-12-06T12:28"
+},
+{
+"id": "act-0621",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": 312.68,
+"currency": "USD",
+"date": "2026-12-06T07:54"
+},
+{
+"id": "act-0833",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": -1823.58,
+"currency": "USD",
+"date": "2026-12-06T02:36"
+},
+{
+"id": "act-0508",
+"merchant": "City Parking",
+"note": "Subscription payment",
+"amount": -1654.98,
+"currency": "USD",
+"date": "2026-12-05T17:36"
+},
+{
+"id": "act-0084",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Refund",
+"amount": 1022.49,
+"currency": "USD",
+"date": "2026-12-05T16:06"
+},
+{
+"id": "act-0129",
+"merchant": "DStv Zimbabwe",
+"note": "Online purchase",
+"amount": -69.3,
+"currency": "USD",
+"date": "2026-12-05T07:12"
+},
+{
+"id": "act-0179",
+"merchant": "Pharmacy Central",
+"note": "Transfer received",
+"amount": -1683.68,
+"currency": "USD",
+"date": "2026-12-05T02:57"
+},
+{
+"id": "act-0342",
+"merchant": "DStv Zimbabwe",
+"note": "Card purchase",
+"amount": 1765.12,
+"currency": "USD",
+"date": "2026-12-04T22:35"
+},
+{
+"id": "act-0697",
+"merchant": "ZESA Prepaid",
+"note": "Transfer sent",
+"amount": -1698.25,
+"currency": "USD",
+"date": "2026-12-04T17:45"
+},
+{
+"id": "act-0758",
+"merchant": "Econet Airtime",
+"note": "Bill payment",
+"amount": -1086.74,
+"currency": "USD",
+"date": "2026-12-04T11:52"
+},
+{
+"id": "act-0660",
+"merchant": "Pharmacy Central",
+"note": "Card purchase",
+"amount": -1959.42,
+"currency": "USD",
+"date": "2026-12-04T06:31"
+},
+{
+"id": "act-0171",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -1770.54,
+"currency": "USD",
+"date": "2026-12-03T19:21"
+},
+{
+"id": "act-0183",
+"merchant": "Shoprite Harare",
+"note": "Airtime purchase",
+"amount": -289.66,
+"currency": "USD",
+"date": "2026-12-03T13:52"
+},
+{
+"id": "act-0199",
+"merchant": "DStv Zimbabwe",
+"note": "Card purchase",
+"amount": -2117.58,
+"currency": "USD",
+"date": "2026-12-03T09:22"
+},
+{
+"id": "act-0460",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": 2043.52,
+"currency": "USD",
+"date": "2026-12-03T05:06"
+},
+{
+"id": "act-0002",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer received",
+"amount": -1549.44,
+"currency": "USD",
+"date": "2026-12-02T04:55"
+},
+{
+"id": "act-0666",
+"merchant": "TelOne",
+"note": "Cash withdrawal",
+"amount": -1001.35,
+"currency": "USD",
+"date": "2026-12-01T20:30"
+},
+{
+"id": "act-0431",
+"merchant": "Econet Airtime",
+"note": "Bill payment",
+"amount": -1282.59,
+"currency": "USD",
+"date": "2026-12-01T20:10"
+},
+{
+"id": "act-0928",
+"merchant": "Rainbow Towers",
+"note": "Online purchase",
+"amount": -2259.2,
+"currency": "USD",
+"date": "2026-12-01T17:45"
+},
+{
+"id": "act-0799",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": -1273.86,
+"currency": "USD",
+"date": "2026-12-01T12:24"
+},
+{
+"id": "act-0524",
+"merchant": "Harare City Council",
+"note": "Airtime purchase",
+"amount": 2231.7,
+"currency": "USD",
+"date": "2026-12-01T07:49"
+},
+{
+"id": "act-0383",
+"merchant": "Pharmacy Central",
+"note": "Card purchase",
+"amount": -2358.99,
+"currency": "USD",
+"date": "2026-12-01T03:49"
+},
+{
+"id": "act-0164",
+"merchant": "City Parking",
+"note": "Transfer sent",
+"amount": -811.34,
+"currency": "USD",
+"date": "2026-11-30T23:23"
+},
+{
+"id": "act-0544",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": -208.47,
+"currency": "USD",
+"date": "2026-11-30T12:28"
+},
+{
+"id": "act-0723",
+"merchant": "Econet Airtime",
+"note": "Card purchase",
+"amount": -1614.18,
+"currency": "USD",
+"date": "2026-11-30T01:37"
+},
+{
+"id": "act-0173",
+"merchant": "Harare International Airport",
+"note": "Wallet top-up",
+"amount": -367.91,
+"currency": "USD",
+"date": "2026-11-29T16:41"
+},
+{
+"id": "act-0323",
+"merchant": "TelOne",
+"note": "Refund",
+"amount": -1711.46,
+"currency": "USD",
+"date": "2026-11-29T15:02"
+},
+{
+"id": "act-0720",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": -973.62,
+"currency": "USD",
+"date": "2026-11-29T11:14"
+},
+{
+"id": "act-0302",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -1312.42,
+"currency": "USD",
+"date": "2026-11-29T02:52"
+},
+{
+"id": "act-0698",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer sent",
+"amount": -354.67,
+"currency": "USD",
+"date": "2026-11-28T23:03"
+},
+{
+"id": "act-0605",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Airtime purchase",
+"amount": -2133.19,
+"currency": "USD",
+"date": "2026-11-28T21:06"
+},
+{
+"id": "act-0361",
+"merchant": "Fuel Depot",
+"note": "Transfer received",
+"amount": -136.6,
+"currency": "USD",
+"date": "2026-11-28T21:05"
+},
+{
+"id": "act-0054",
+"merchant": "City Parking",
+"note": "Transfer received",
+"amount": 957.41,
+"currency": "USD",
+"date": "2026-11-28T18:03"
+},
+{
+"id": "act-0092",
+"merchant": "Shoprite Harare",
+"note": "Transfer received",
+"amount": -589.28,
+"currency": "USD",
+"date": "2026-11-28T15:12"
+},
+{
+"id": "act-0953",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -1780.12,
+"currency": "USD",
+"date": "2026-11-28T08:54"
+},
+{
+"id": "act-0098",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -2088.76,
+"currency": "USD",
+"date": "2026-11-28T08:38"
+},
+{
+"id": "act-0224",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer received",
+"amount": -1214.47,
+"currency": "USD",
+"date": "2026-11-28T08:32"
+},
+{
+"id": "act-0285",
+"merchant": "Shoprite Harare",
+"note": "Wallet top-up",
+"amount": 2210.14,
+"currency": "USD",
+"date": "2026-11-28T07:08"
+},
+{
+"id": "act-0858",
+"merchant": "Econet Airtime",
+"note": "Cash withdrawal",
+"amount": -1185.36,
+"currency": "USD",
+"date": "2026-11-27T21:04"
+},
+{
+"id": "act-0978",
+"merchant": "Baker's Inn",
+"note": "Transfer received",
+"amount": -886.8,
+"currency": "USD",
+"date": "2026-11-27T18:35"
+},
+{
+"id": "act-0996",
+"merchant": "City Parking",
+"note": "Bill payment",
+"amount": -420.3,
+"currency": "USD",
+"date": "2026-11-27T15:57"
+},
+{
+"id": "act-0186",
+"merchant": "National Railways of Zimbabwe",
+"note": "Bill payment",
+"amount": -1186.4,
+"currency": "USD",
+"date": "2026-11-27T13:14"
+},
+{
+"id": "act-0253",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": -1025.05,
+"currency": "USD",
+"date": "2026-11-27T12:20"
+},
+{
+"id": "act-0867",
+"merchant": "TelOne",
+"note": "Airtime purchase",
+"amount": -994.18,
+"currency": "USD",
+"date": "2026-11-27T09:11"
+},
+{
+"id": "act-0487",
+"merchant": "Econet Airtime",
+"note": "Cash withdrawal",
+"amount": -1867.05,
+"currency": "USD",
+"date": "2026-11-27T09:02"
+},
+{
+"id": "act-0476",
+"merchant": "Shoprite Harare",
+"note": "Transfer received",
+"amount": -1943.41,
+"currency": "USD",
+"date": "2026-11-27T08:06"
+},
+{
+"id": "act-0828",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": -1635.13,
+"currency": "USD",
+"date": "2026-11-27T01:01"
+},
+{
+"id": "act-0298",
+"merchant": "ZESA Prepaid",
+"note": "Online purchase",
+"amount": -2003.9,
+"currency": "USD",
+"date": "2026-11-26T22:35"
+},
+{
+"id": "act-0664",
+"merchant": "Fuel Depot",
+"note": "Airtime purchase",
+"amount": -1983.2,
+"currency": "USD",
+"date": "2026-11-26T20:16"
+},
+{
+"id": "act-0590",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Subscription payment",
+"amount": -439.33,
+"currency": "USD",
+"date": "2026-11-26T18:41"
+},
+{
+"id": "act-0480",
+"merchant": "Fuel Depot",
+"note": "Subscription payment",
+"amount": -2110.02,
+"currency": "USD",
+"date": "2026-11-26T16:35"
+},
+{
+"id": "act-0259",
+"merchant": "Pharmacy Central",
+"note": "Bill payment",
+"amount": 937.28,
+"currency": "USD",
+"date": "2026-11-26T01:05"
+},
+{
+"id": "act-0447",
+"merchant": "Baker's Inn",
+"note": "Subscription payment",
+"amount": -2067.99,
+"currency": "USD",
+"date": "2026-11-25T20:58"
+},
+{
+"id": "act-0631",
+"merchant": "Rainbow Towers",
+"note": "Online purchase",
+"amount": -1309.14,
+"currency": "USD",
+"date": "2026-11-25T19:25"
+},
+{
+"id": "act-0372",
+"merchant": "Shoprite Harare",
+"note": "Refund",
+"amount": -2201.06,
+"currency": "USD",
+"date": "2026-11-25T19:12"
+},
+{
+"id": "act-0351",
+"merchant": "ZESA Prepaid",
+"note": "Refund",
+"amount": -1558.48,
+"currency": "USD",
+"date": "2026-11-25T18:45"
+},
+{
+"id": "act-0875",
+"merchant": "Rainbow Towers",
+"note": "Transfer sent",
+"amount": 869.48,
+"currency": "USD",
+"date": "2026-11-25T15:54"
+},
+{
+"id": "act-0822",
+"merchant": "Zimpost",
+"note": "Bill payment",
+"amount": -1248.92,
+"currency": "USD",
+"date": "2026-11-25T13:25"
+},
+{
+"id": "act-0039",
+"merchant": "Harare International Airport",
+"note": "Cash withdrawal",
+"amount": -1962.27,
+"currency": "USD",
+"date": "2026-11-25T06:23"
+},
+{
+"id": "act-0908",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": -77.5,
+"currency": "USD",
+"date": "2026-11-25T03:54"
+},
+{
+"id": "act-0296",
+"merchant": "Harare International Airport",
+"note": "Online purchase",
+"amount": -1530.7,
+"currency": "USD",
+"date": "2026-11-25T02:42"
+},
+{
+"id": "act-0050",
+"merchant": "Rainbow Towers",
+"note": "Bill payment",
+"amount": -1326.39,
+"currency": "USD",
+"date": "2026-11-25T00:55"
+},
+{
+"id": "act-0718",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": -2062.16,
+"currency": "USD",
+"date": "2026-11-24T14:50"
+},
+{
+"id": "act-0228",
+"merchant": "Pharmacy Central",
+"note": "Wallet top-up",
+"amount": 1073.06,
+"currency": "USD",
+"date": "2026-11-24T12:10"
+},
+{
+"id": "act-0927",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -969.39,
+"currency": "USD",
+"date": "2026-11-24T06:00"
+},
+{
+"id": "act-0117",
+"merchant": "OK Supermarket",
+"note": "Online purchase",
+"amount": -1051.93,
+"currency": "USD",
+"date": "2026-11-24T01:51"
+},
+{
+"id": "act-0114",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer sent",
+"amount": -720.59,
+"currency": "USD",
+"date": "2026-11-23T18:25"
+},
+{
+"id": "act-0861",
+"merchant": "National Railways of Zimbabwe",
+"note": "Transfer sent",
+"amount": -1108.95,
+"currency": "USD",
+"date": "2026-11-23T18:16"
+},
+{
+"id": "act-0461",
+"merchant": "Econet Airtime",
+"note": "Subscription payment",
+"amount": -1961.92,
+"currency": "USD",
+"date": "2026-11-23T17:10"
+},
+{
+"id": "act-0208",
+"merchant": "Steward Bank Transfer",
+"note": "Bill payment",
+"amount": -1037.65,
+"currency": "USD",
+"date": "2026-11-23T17:00"
+},
+{
+"id": "act-0012",
+"merchant": "ZESA Prepaid",
+"note": "Airtime purchase",
+"amount": -1796.17,
+"currency": "USD",
+"date": "2026-11-23T06:46"
+},
+{
+"id": "act-0512",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": -700.18,
+"currency": "USD",
+"date": "2026-11-23T06:12"
+},
+{
+"id": "act-0154",
+"merchant": "City Parking",
+"note": "Airtime purchase",
+"amount": -122.06,
+"currency": "USD",
+"date": "2026-11-23T05:42"
+},
+{
+"id": "act-0352",
+"merchant": "National Railways of Zimbabwe",
+"note": "Bill payment",
+"amount": -615.8,
+"currency": "USD",
+"date": "2026-11-23T02:52"
+},
+{
+"id": "act-0721",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": 1866.93,
+"currency": "USD",
+"date": "2026-11-22T18:11"
+},
+{
+"id": "act-0036",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": 561.82,
+"currency": "USD",
+"date": "2026-11-22T08:50"
+},
+{
+"id": "act-0750",
+"merchant": "DStv Zimbabwe",
+"note": "Subscription payment",
+"amount": -260.95,
+"currency": "USD",
+"date": "2026-11-21T21:47"
+},
+{
+"id": "act-0120",
+"merchant": "Baker's Inn",
+"note": "Transfer received",
+"amount": -802.03,
+"currency": "USD",
+"date": "2026-11-21T19:21"
+},
+{
+"id": "act-0374",
+"merchant": "Harare City Council",
+"note": "Subscription payment",
+"amount": -1327.24,
+"currency": "USD",
+"date": "2026-11-21T17:21"
+},
+{
+"id": "act-0801",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -1228.48,
+"currency": "USD",
+"date": "2026-11-21T15:37"
+},
+{
+"id": "act-0187",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": 1687.97,
+"currency": "USD",
+"date": "2026-11-21T14:30"
+},
+{
+"id": "act-0542",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -1984.5,
+"currency": "USD",
+"date": "2026-11-21T13:07"
+},
+{
+"id": "act-0922",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer sent",
+"amount": -859.78,
+"currency": "USD",
+"date": "2026-11-21T09:55"
+},
+{
+"id": "act-0421",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -1973.67,
+"currency": "USD",
+"date": "2026-11-21T00:24"
+},
+{
+"id": "act-0397",
+"merchant": "Rainbow Towers",
+"note": "Bill payment",
+"amount": -705.11,
+"currency": "USD",
+"date": "2026-11-20T18:50"
+},
+{
+"id": "act-0185",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -1380.6,
+"currency": "USD",
+"date": "2026-11-20T16:30"
+},
+{
+"id": "act-0468",
+"merchant": "Rainbow Towers",
+"note": "Transfer received",
+"amount": -1025.77,
+"currency": "USD",
+"date": "2026-11-19T19:41"
+},
+{
+"id": "act-0464",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": -2020.97,
+"currency": "USD",
+"date": "2026-11-19T08:00"
+},
+{
+"id": "act-0254",
+"merchant": "Econet Airtime",
+"note": "Wallet top-up",
+"amount": -1960.54,
+"currency": "USD",
+"date": "2026-11-19T07:38"
+},
+{
+"id": "act-0731",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": -1264.95,
+"currency": "USD",
+"date": "2026-11-19T07:36"
+},
+{
+"id": "act-0886",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Cash withdrawal",
+"amount": -1810.33,
+"currency": "USD",
+"date": "2026-11-19T05:41"
+},
+{
+"id": "act-0373",
+"merchant": "OK Supermarket",
+"note": "Card purchase",
+"amount": -2210.18,
+"currency": "USD",
+"date": "2026-11-19T04:15"
+},
+{
+"id": "act-0180",
+"merchant": "Zimnat Insurance",
+"note": "Transfer received",
+"amount": -2064.51,
+"currency": "USD",
+"date": "2026-11-18T22:07"
+},
+{
+"id": "act-0725",
+"merchant": "Fuel Depot",
+"note": "Cash withdrawal",
+"amount": -1358.73,
+"currency": "USD",
+"date": "2026-11-18T22:02"
+},
+{
+"id": "act-0060",
+"merchant": "DStv Zimbabwe",
+"note": "Airtime purchase",
+"amount": -862.01,
+"currency": "USD",
+"date": "2026-11-18T16:11"
+},
+{
+"id": "act-0970",
+"merchant": "Econet Airtime",
+"note": "Card purchase",
+"amount": -1254.91,
+"currency": "USD",
+"date": "2026-11-18T10:26"
+},
+{
+"id": "act-0800",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -130.17,
+"currency": "USD",
+"date": "2026-11-18T05:00"
+},
+{
+"id": "act-0462",
+"merchant": "Shoprite Harare",
+"note": "Airtime purchase",
+"amount": -297.05,
+"currency": "USD",
+"date": "2026-11-18T03:27"
+},
+{
+"id": "act-0916",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Cash withdrawal",
+"amount": -855.74,
+"currency": "USD",
+"date": "2026-11-18T03:10"
+},
+{
+"id": "act-0044",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": 2436.86,
+"currency": "USD",
+"date": "2026-11-17T15:00"
+},
+{
+"id": "act-0299",
+"merchant": "National Railways of Zimbabwe",
+"note": "Subscription payment",
+"amount": -951.83,
+"currency": "USD",
+"date": "2026-11-17T06:36"
+},
+{
+"id": "act-0273",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": -526.25,
+"currency": "USD",
+"date": "2026-11-17T02:32"
+},
+{
+"id": "act-0279",
+"merchant": "TM Pick n Pay",
+"note": "Cash withdrawal",
+"amount": -330.03,
+"currency": "USD",
+"date": "2026-11-17T01:32"
+},
+{
+"id": "act-0532",
+"merchant": "Fuel Depot",
+"note": "Airtime purchase",
+"amount": -2329.15,
+"currency": "USD",
+"date": "2026-11-16T18:25"
+},
+{
+"id": "act-0219",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": -1994.35,
+"currency": "USD",
+"date": "2026-11-16T15:49"
+},
+{
+"id": "act-0387",
+"merchant": "Harare City Council",
+"note": "Online purchase",
+"amount": -1147.3,
+"currency": "USD",
+"date": "2026-11-16T10:39"
+},
+{
+"id": "act-0681",
+"merchant": "Fuel Depot",
+"note": "Card purchase",
+"amount": 1924.44,
+"currency": "USD",
+"date": "2026-11-16T06:14"
+},
+{
+"id": "act-0223",
+"merchant": "Fuel Depot",
+"note": "Online purchase",
+"amount": -968.12,
+"currency": "USD",
+"date": "2026-11-16T04:19"
+},
+{
+"id": "act-0398",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": -787.28,
+"currency": "USD",
+"date": "2026-11-16T02:37"
+},
+{
+"id": "act-0815",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": 1493.26,
+"currency": "USD",
+"date": "2026-11-16T00:14"
+},
+{
+"id": "act-0212",
+"merchant": "Pharmacy Central",
+"note": "Online purchase",
+"amount": -50.62,
+"currency": "USD",
+"date": "2026-11-15T19:05"
+},
+{
+"id": "act-0546",
+"merchant": "Rainbow Towers",
+"note": "Transfer received",
+"amount": -332.28,
+"currency": "USD",
+"date": "2026-11-15T15:17"
+},
+{
+"id": "act-0386",
+"merchant": "City Parking",
+"note": "Card purchase",
+"amount": 1982.28,
+"currency": "USD",
+"date": "2026-11-15T14:28"
+},
+{
+"id": "act-0910",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": -2144.37,
+"currency": "USD",
+"date": "2026-11-15T13:01"
+},
+{
+"id": "act-0023",
+"merchant": "Harare International Airport",
+"note": "Wallet top-up",
+"amount": -632.93,
+"currency": "USD",
+"date": "2026-11-15T11:55"
+},
+{
+"id": "act-0317",
+"merchant": "TM Pick n Pay",
+"note": "Bill payment",
+"amount": -755.5,
+"currency": "USD",
+"date": "2026-11-15T09:38"
+},
+{
+"id": "act-0467",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer sent",
+"amount": -728.86,
+"currency": "USD",
+"date": "2026-11-15T09:28"
+},
+{
+"id": "act-0247",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": -1614.59,
+"currency": "USD",
+"date": "2026-11-15T07:59"
+},
+{
+"id": "act-0872",
+"merchant": "Harare City Council",
+"note": "Card purchase",
+"amount": -1190.94,
+"currency": "USD",
+"date": "2026-11-15T06:22"
+},
+{
+"id": "act-0040",
+"merchant": "TelOne",
+"note": "Wallet top-up",
+"amount": -150.6,
+"currency": "USD",
+"date": "2026-11-15T00:06"
+},
+{
+"id": "act-0150",
+"merchant": "Pharmacy Central",
+"note": "Cash withdrawal",
+"amount": -1635.33,
+"currency": "USD",
+"date": "2026-11-14T23:06"
+},
+{
+"id": "act-0337",
+"merchant": "TM Pick n Pay",
+"note": "Cash withdrawal",
+"amount": -1784.97,
+"currency": "USD",
+"date": "2026-11-14T10:27"
+},
+{
+"id": "act-0466",
+"merchant": "Zimnat Insurance",
+"note": "Cash withdrawal",
+"amount": -1111.87,
+"currency": "USD",
+"date": "2026-11-14T05:20"
+},
+{
+"id": "act-0710",
+"merchant": "Harare City Council",
+"note": "Cash withdrawal",
+"amount": -2009.15,
+"currency": "USD",
+"date": "2026-11-13T18:42"
+},
+{
+"id": "act-0500",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Bill payment",
+"amount": -1800.55,
+"currency": "USD",
+"date": "2026-11-13T16:23"
+},
+{
+"id": "act-0459",
+"merchant": "Zimnat Insurance",
+"note": "Online purchase",
+"amount": -651.05,
+"currency": "USD",
+"date": "2026-11-13T14:45"
+},
+{
+"id": "act-0231",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -339.53,
+"currency": "USD",
+"date": "2026-11-13T10:41"
+},
+{
+"id": "act-0669",
+"merchant": "Steward Bank Transfer",
+"note": "Airtime purchase",
+"amount": -1409.61,
+"currency": "USD",
+"date": "2026-11-13T07:41"
+},
+{
+"id": "act-0106",
+"merchant": "Rainbow Towers",
+"note": "Subscription payment",
+"amount": -1355.8,
+"currency": "USD",
+"date": "2026-11-13T03:45"
+},
+{
+"id": "act-0252",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": -1497.46,
+"currency": "USD",
+"date": "2026-11-13T03:27"
+},
+{
+"id": "act-0829",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": 410.42,
+"currency": "USD",
+"date": "2026-11-13T02:53"
+},
+{
+"id": "act-0901",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -1802.56,
+"currency": "USD",
+"date": "2026-11-12T15:39"
+},
+{
+"id": "act-0880",
+"merchant": "Harare City Council",
+"note": "Bill payment",
+"amount": -288.02,
+"currency": "USD",
+"date": "2026-11-12T10:30"
+},
+{
+"id": "act-0939",
+"merchant": "Harare International Airport",
+"note": "Wallet top-up",
+"amount": -1373.44,
+"currency": "USD",
+"date": "2026-11-12T04:45"
+},
+{
+"id": "act-0602",
+"merchant": "Baker's Inn",
+"note": "Online purchase",
+"amount": -616.24,
+"currency": "USD",
+"date": "2026-11-11T23:02"
+},
+{
+"id": "act-0516",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": -461.71,
+"currency": "USD",
+"date": "2026-11-11T13:57"
+},
+{
+"id": "act-0862",
+"merchant": "National Railways of Zimbabwe",
+"note": "Wallet top-up",
+"amount": -2177.01,
+"currency": "USD",
+"date": "2026-11-11T12:14"
+},
+{
+"id": "act-0622",
+"merchant": "Harare City Council",
+"note": "Online purchase",
+"amount": -1461.98,
+"currency": "USD",
+"date": "2026-11-11T08:10"
+},
+{
+"id": "act-0444",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -2279.28,
+"currency": "USD",
+"date": "2026-11-10T13:14"
+},
+{
+"id": "act-0781",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -523.63,
+"currency": "USD",
+"date": "2026-11-10T07:27"
+},
+{
+"id": "act-0606",
+"merchant": "ZESA Prepaid",
+"note": "Card purchase",
+"amount": 1118.22,
+"currency": "USD",
+"date": "2026-11-09T22:06"
+},
+{
+"id": "act-0439",
+"merchant": "Rainbow Towers",
+"note": "Card purchase",
+"amount": 2498.15,
+"currency": "USD",
+"date": "2026-11-09T20:52"
+},
+{
+"id": "act-0330",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -228.87,
+"currency": "USD",
+"date": "2026-11-09T19:49"
+},
+{
+"id": "act-0816",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Card purchase",
+"amount": -1281.48,
+"currency": "USD",
+"date": "2026-11-09T19:22"
+},
+{
+"id": "act-0705",
+"merchant": "Harare International Airport",
+"note": "Online purchase",
+"amount": -2168.15,
+"currency": "USD",
+"date": "2026-11-09T12:49"
+},
+{
+"id": "act-0541",
+"merchant": "City Parking",
+"note": "Cash withdrawal",
+"amount": -1480.63,
+"currency": "USD",
+"date": "2026-11-09T08:55"
+},
+{
+"id": "act-0709",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": 1545.65,
+"currency": "USD",
+"date": "2026-11-09T00:33"
+},
+{
+"id": "act-0034",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": 2119.68,
+"currency": "USD",
+"date": "2026-11-08T22:57"
+},
+{
+"id": "act-0673",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Subscription payment",
+"amount": -1762.28,
+"currency": "USD",
+"date": "2026-11-08T20:48"
+},
+{
+"id": "act-0837",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": 1334.6,
+"currency": "USD",
+"date": "2026-11-08T09:03"
+},
+{
+"id": "act-0320",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -1673.83,
+"currency": "USD",
+"date": "2026-11-08T04:34"
+},
+{
+"id": "act-0550",
+"merchant": "Baker's Inn",
+"note": "Online purchase",
+"amount": -393.77,
+"currency": "USD",
+"date": "2026-11-08T04:01"
+},
+{
+"id": "act-0153",
+"merchant": "TelOne",
+"note": "Bill payment",
+"amount": -1994.76,
+"currency": "USD",
+"date": "2026-11-08T01:32"
+},
+{
+"id": "act-0905",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -1634.51,
+"currency": "USD",
+"date": "2026-11-07T10:47"
+},
+{
+"id": "act-0241",
+"merchant": "National Railways of Zimbabwe",
+"note": "Wallet top-up",
+"amount": -2292.94,
+"currency": "USD",
+"date": "2026-11-07T08:15"
+},
+{
+"id": "act-0475",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Wallet top-up",
+"amount": -965.37,
+"currency": "USD",
+"date": "2026-11-07T06:03"
+},
+{
+"id": "act-0759",
+"merchant": "Fuel Depot",
+"note": "Subscription payment",
+"amount": -553.5,
+"currency": "USD",
+"date": "2026-11-07T05:54"
+},
+{
+"id": "act-0659",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -2268.91,
+"currency": "USD",
+"date": "2026-11-06T21:47"
+},
+{
+"id": "act-0132",
+"merchant": "TelOne",
+"note": "Airtime purchase",
+"amount": -875.24,
+"currency": "USD",
+"date": "2026-11-06T16:06"
+},
+{
+"id": "act-0291",
+"merchant": "Econet Airtime",
+"note": "Subscription payment",
+"amount": -1995.53,
+"currency": "USD",
+"date": "2026-11-06T03:40"
+},
+{
+"id": "act-0599",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": -742.59,
+"currency": "USD",
+"date": "2026-11-06T02:29"
+},
+{
+"id": "act-0639",
+"merchant": "Zimpost",
+"note": "Transfer sent",
+"amount": -2120.42,
+"currency": "USD",
+"date": "2026-11-06T00:59"
+},
+{
+"id": "act-0849",
+"merchant": "TelOne",
+"note": "Card purchase",
+"amount": 399.84,
+"currency": "USD",
+"date": "2026-11-05T22:52"
+},
+{
+"id": "act-0788",
+"merchant": "Harare International Airport",
+"note": "Transfer received",
+"amount": -1691.21,
+"currency": "USD",
+"date": "2026-11-05T17:52"
+},
+{
+"id": "act-0297",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -750.57,
+"currency": "USD",
+"date": "2026-11-05T16:33"
+},
+{
+"id": "act-0595",
+"merchant": "Shoprite Harare",
+"note": "Card purchase",
+"amount": -1558.43,
+"currency": "USD",
+"date": "2026-11-05T11:19"
+},
+{
+"id": "act-0965",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -469.27,
+"currency": "USD",
+"date": "2026-11-05T08:51"
+},
+{
+"id": "act-0704",
+"merchant": "Steward Bank Transfer",
+"note": "Cash withdrawal",
+"amount": -992.95,
+"currency": "USD",
+"date": "2026-11-05T07:59"
+},
+{
+"id": "act-0032",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer received",
+"amount": -1056.94,
+"currency": "USD",
+"date": "2026-11-05T01:45"
+},
+{
+"id": "act-0417",
+"merchant": "TelOne",
+"note": "Transfer received",
+"amount": -60.7,
+"currency": "USD",
+"date": "2026-11-05T01:17"
+},
+{
+"id": "act-0016",
+"merchant": "TelOne",
+"note": "Refund",
+"amount": 239.81,
+"currency": "USD",
+"date": "2026-11-04T22:51"
+},
+{
+"id": "act-0338",
+"merchant": "Zimnat Insurance",
+"note": "Cash withdrawal",
+"amount": 206.24,
+"currency": "USD",
+"date": "2026-11-04T01:57"
+},
+{
+"id": "act-0896",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": -1378.01,
+"currency": "USD",
+"date": "2026-11-04T01:37"
+},
+{
+"id": "act-0327",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": -716.72,
+"currency": "USD",
+"date": "2026-11-03T22:39"
+},
+{
+"id": "act-0914",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": -80.83,
+"currency": "USD",
+"date": "2026-11-03T20:38"
+},
+{
+"id": "act-0433",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -1442.57,
+"currency": "USD",
+"date": "2026-11-03T09:43"
+},
+{
+"id": "act-0983",
+"merchant": "Harare City Council",
+"note": "Online purchase",
+"amount": -2145.31,
+"currency": "USD",
+"date": "2026-11-03T09:29"
+},
+{
+"id": "act-0095",
+"merchant": "TelOne",
+"note": "Bill payment",
+"amount": -1589.81,
+"currency": "USD",
+"date": "2026-11-03T06:11"
+},
+{
+"id": "act-0950",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": -143.91,
+"currency": "USD",
+"date": "2026-11-02T18:57"
+},
+{
+"id": "act-0580",
+"merchant": "ZESA Prepaid",
+"note": "Online purchase",
+"amount": -1536.53,
+"currency": "USD",
+"date": "2026-11-02T04:30"
+},
+{
+"id": "act-0425",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -1763.39,
+"currency": "USD",
+"date": "2026-11-02T03:45"
+},
+{
+"id": "act-0884",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": -1220.16,
+"currency": "USD",
+"date": "2026-11-02T02:13"
+},
+{
+"id": "act-0847",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": -179.27,
+"currency": "USD",
+"date": "2026-11-01T23:49"
+},
+{
+"id": "act-0663",
+"merchant": "Shoprite Harare",
+"note": "Online purchase",
+"amount": -45.77,
+"currency": "USD",
+"date": "2026-11-01T23:26"
+},
+{
+"id": "act-0695",
+"merchant": "Econet Airtime",
+"note": "Refund",
+"amount": -951.04,
+"currency": "USD",
+"date": "2026-11-01T23:18"
+},
+{
+"id": "act-0118",
+"merchant": "Rainbow Towers",
+"note": "Online purchase",
+"amount": 224.79,
+"currency": "USD",
+"date": "2026-11-01T22:25"
+},
+{
+"id": "act-0300",
+"merchant": "Baker's Inn",
+"note": "Refund",
+"amount": 2165.0,
+"currency": "USD",
+"date": "2026-11-01T19:52"
+},
+{
+"id": "act-0628",
+"merchant": "Zimpost",
+"note": "Transfer received",
+"amount": -1602.81,
+"currency": "USD",
+"date": "2026-11-01T03:01"
+},
+{
+"id": "act-0752",
+"merchant": "Harare City Council",
+"note": "Transfer received",
+"amount": -903.64,
+"currency": "USD",
+"date": "2026-10-31T23:38"
+},
+{
+"id": "act-0596",
+"merchant": "DStv Zimbabwe",
+"note": "Subscription payment",
+"amount": -1094.05,
+"currency": "USD",
+"date": "2026-10-31T04:25"
+},
+{
+"id": "act-0066",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Cash withdrawal",
+"amount": -1635.06,
+"currency": "USD",
+"date": "2026-10-30T20:14"
+},
+{
+"id": "act-0775",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -269.6,
+"currency": "USD",
+"date": "2026-10-30T16:15"
+},
+{
+"id": "act-0944",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -753.37,
+"currency": "USD",
+"date": "2026-10-30T02:28"
+},
+{
+"id": "act-0915",
+"merchant": "Baker's Inn",
+"note": "Refund",
+"amount": -741.42,
+"currency": "USD",
+"date": "2026-10-29T21:28"
+},
+{
+"id": "act-0347",
+"merchant": "Econet Airtime",
+"note": "Card purchase",
+"amount": -1409.89,
+"currency": "USD",
+"date": "2026-10-29T21:14"
+},
+{
+"id": "act-0577",
+"merchant": "DStv Zimbabwe",
+"note": "Cash withdrawal",
+"amount": -771.63,
+"currency": "USD",
+"date": "2026-10-29T16:13"
+},
+{
+"id": "act-0798",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": -116.25,
+"currency": "USD",
+"date": "2026-10-29T01:49"
+},
+{
+"id": "act-0648",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Bill payment",
+"amount": -733.17,
+"currency": "USD",
+"date": "2026-10-28T23:50"
+},
+{
+"id": "act-0823",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -1046.21,
+"currency": "USD",
+"date": "2026-10-28T20:12"
+},
+{
+"id": "act-0981",
+"merchant": "TelOne",
+"note": "Card purchase",
+"amount": -637.67,
+"currency": "USD",
+"date": "2026-10-28T20:00"
+},
+{
+"id": "act-0490",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Bill payment",
+"amount": -1141.78,
+"currency": "USD",
+"date": "2026-10-28T18:45"
+},
+{
+"id": "act-0051",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer sent",
+"amount": -10.79,
+"currency": "USD",
+"date": "2026-10-28T17:20"
+},
+{
+"id": "act-0043",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Subscription payment",
+"amount": -627.2,
+"currency": "USD",
+"date": "2026-10-28T16:18"
+},
+{
+"id": "act-0235",
+"merchant": "Zimpost",
+"note": "Transfer sent",
+"amount": -1736.7,
+"currency": "USD",
+"date": "2026-10-28T15:22"
+},
+{
+"id": "act-0762",
+"merchant": "TelOne",
+"note": "Card purchase",
+"amount": -1163.21,
+"currency": "USD",
+"date": "2026-10-28T13:27"
+},
+{
+"id": "act-0449",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer sent",
+"amount": 531.86,
+"currency": "USD",
+"date": "2026-10-28T08:04"
+},
+{
+"id": "act-0440",
+"merchant": "OK Supermarket",
+"note": "Airtime purchase",
+"amount": -2274.41,
+"currency": "USD",
+"date": "2026-10-28T01:45"
+},
+{
+"id": "act-0452",
+"merchant": "Econet Airtime",
+"note": "Cash withdrawal",
+"amount": -560.97,
+"currency": "USD",
+"date": "2026-10-28T01:23"
+},
+{
+"id": "act-0346",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": -986.23,
+"currency": "USD",
+"date": "2026-10-27T23:19"
+},
+{
+"id": "act-0591",
+"merchant": "Harare International Airport",
+"note": "Airtime purchase",
+"amount": 1138.32,
+"currency": "USD",
+"date": "2026-10-27T16:39"
+},
+{
+"id": "act-0359",
+"merchant": "Econet Airtime",
+"note": "Bill payment",
+"amount": -1093.35,
+"currency": "USD",
+"date": "2026-10-27T14:36"
+},
+{
+"id": "act-0790",
+"merchant": "ZESA Prepaid",
+"note": "Subscription payment",
+"amount": -1808.32,
+"currency": "USD",
+"date": "2026-10-27T09:44"
+},
+{
+"id": "act-0256",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -1657.55,
+"currency": "USD",
+"date": "2026-10-27T08:56"
+},
+{
+"id": "act-0863",
+"merchant": "Rainbow Towers",
+"note": "Airtime purchase",
+"amount": -2042.89,
+"currency": "USD",
+"date": "2026-10-27T04:35"
+},
+{
+"id": "act-0174",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -617.01,
+"currency": "USD",
+"date": "2026-10-27T01:36"
+},
+{
+"id": "act-0889",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -2091.45,
+"currency": "USD",
+"date": "2026-10-27T00:30"
+},
+{
+"id": "act-0401",
+"merchant": "Pharmacy Central",
+"note": "Online purchase",
+"amount": 1130.33,
+"currency": "USD",
+"date": "2026-10-26T21:41"
+},
+{
+"id": "act-0492",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Wallet top-up",
+"amount": -197.28,
+"currency": "USD",
+"date": "2026-10-26T21:11"
+},
+{
+"id": "act-0455",
+"merchant": "OK Supermarket",
+"note": "Transfer sent",
+"amount": 965.04,
+"currency": "USD",
+"date": "2026-10-26T13:36"
+},
+{
+"id": "act-0598",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -1634.12,
+"currency": "USD",
+"date": "2026-10-26T13:34"
+},
+{
+"id": "act-0507",
+"merchant": "Steward Bank Transfer",
+"note": "Cash withdrawal",
+"amount": -231.45,
+"currency": "USD",
+"date": "2026-10-26T12:34"
+},
+{
+"id": "act-0985",
+"merchant": "Steward Bank Transfer",
+"note": "Card purchase",
+"amount": -1794.79,
+"currency": "USD",
+"date": "2026-10-26T11:40"
+},
+{
+"id": "act-0716",
+"merchant": "Baker's Inn",
+"note": "Transfer received",
+"amount": -2031.0,
+"currency": "USD",
+"date": "2026-10-26T05:06"
+},
+{
+"id": "act-0240",
+"merchant": "DStv Zimbabwe",
+"note": "Card purchase",
+"amount": 426.32,
+"currency": "USD",
+"date": "2026-10-26T03:05"
+},
+{
+"id": "act-0276",
+"merchant": "Harare International Airport",
+"note": "Card purchase",
+"amount": -319.64,
+"currency": "USD",
+"date": "2026-10-25T23:45"
+},
+{
+"id": "act-0930",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -1738.17,
+"currency": "USD",
+"date": "2026-10-25T21:48"
+},
+{
+"id": "act-0680",
+"merchant": "Zimnat Insurance",
+"note": "Transfer received",
+"amount": -2208.2,
+"currency": "USD",
+"date": "2026-10-25T14:03"
+},
+{
+"id": "act-0292",
+"merchant": "ZESA Prepaid",
+"note": "Bill payment",
+"amount": -702.66,
+"currency": "USD",
+"date": "2026-10-25T06:54"
+},
+{
+"id": "act-0668",
+"merchant": "ZESA Prepaid",
+"note": "Card purchase",
+"amount": -2490.46,
+"currency": "USD",
+"date": "2026-10-25T02:53"
+},
+{
+"id": "act-0230",
+"merchant": "City Parking",
+"note": "Bill payment",
+"amount": -875.38,
+"currency": "USD",
+"date": "2026-10-25T02:02"
+},
+{
+"id": "act-0414",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Airtime purchase",
+"amount": -305.76,
+"currency": "USD",
+"date": "2026-10-25T00:38"
+},
+{
+"id": "act-0515",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -2485.46,
+"currency": "USD",
+"date": "2026-10-24T20:24"
+},
+{
+"id": "act-0932",
+"merchant": "Harare International Airport",
+"note": "Refund",
+"amount": -189.57,
+"currency": "USD",
+"date": "2026-10-24T05:14"
+},
+{
+"id": "act-0358",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -2227.99,
+"currency": "USD",
+"date": "2026-10-24T02:09"
+},
+{
+"id": "act-0182",
+"merchant": "Zimnat Insurance",
+"note": "Bill payment",
+"amount": -728.35,
+"currency": "USD",
+"date": "2026-10-23T23:52"
+},
+{
+"id": "act-0948",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -900.25,
+"currency": "USD",
+"date": "2026-10-23T20:22"
+},
+{
+"id": "act-0846",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer sent",
+"amount": -1128.88,
+"currency": "USD",
+"date": "2026-10-23T19:19"
+},
+{
+"id": "act-0874",
+"merchant": "ZESA Prepaid",
+"note": "Online purchase",
+"amount": -1714.02,
+"currency": "USD",
+"date": "2026-10-23T18:06"
+},
+{
+"id": "act-0778",
+"merchant": "DStv Zimbabwe",
+"note": "Refund",
+"amount": -2212.8,
+"currency": "USD",
+"date": "2026-10-23T12:57"
+},
+{
+"id": "act-0053",
+"merchant": "OK Supermarket",
+"note": "Card purchase",
+"amount": -2189.34,
+"currency": "USD",
+"date": "2026-10-22T19:33"
+},
+{
+"id": "act-0496",
+"merchant": "Econet Airtime",
+"note": "Airtime purchase",
+"amount": -2192.82,
+"currency": "USD",
+"date": "2026-10-22T17:55"
+},
+{
+"id": "act-0505",
+"merchant": "Harare City Council",
+"note": "Online purchase",
+"amount": -735.12,
+"currency": "USD",
+"date": "2026-10-22T15:58"
+},
+{
+"id": "act-0377",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": -2408.1,
+"currency": "USD",
+"date": "2026-10-22T13:45"
+},
+{
+"id": "act-0979",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer received",
+"amount": -2465.88,
+"currency": "USD",
+"date": "2026-10-22T12:13"
+},
+{
+"id": "act-0923",
+"merchant": "Zimnat Insurance",
+"note": "Bill payment",
+"amount": -1986.13,
+"currency": "USD",
+"date": "2026-10-22T10:32"
+},
+{
+"id": "act-0995",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": -140.61,
+"currency": "USD",
+"date": "2026-10-22T10:17"
+},
+{
+"id": "act-0904",
+"merchant": "DStv Zimbabwe",
+"note": "Wallet top-up",
+"amount": -1760.81,
+"currency": "USD",
+"date": "2026-10-22T09:50"
+},
+{
+"id": "act-0819",
+"merchant": "National Railways of Zimbabwe",
+"note": "Transfer received",
+"amount": -1376.13,
+"currency": "USD",
+"date": "2026-10-22T07:40"
+},
+{
+"id": "act-0477",
+"merchant": "ZESA Prepaid",
+"note": "Cash withdrawal",
+"amount": -1238.2,
+"currency": "USD",
+"date": "2026-10-22T03:49"
+},
+{
+"id": "act-0225",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": -1587.48,
+"currency": "USD",
+"date": "2026-10-21T21:57"
+},
+{
+"id": "act-0582",
+"merchant": "Steward Bank Transfer",
+"note": "Airtime purchase",
+"amount": -1084.43,
+"currency": "USD",
+"date": "2026-10-21T21:52"
+},
+{
+"id": "act-0946",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -1584.38,
+"currency": "USD",
+"date": "2026-10-21T18:18"
+},
+{
+"id": "act-0774",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -493.77,
+"currency": "USD",
+"date": "2026-10-21T10:57"
+},
+{
+"id": "act-0147",
+"merchant": "ZESA Prepaid",
+"note": "Transfer sent",
+"amount": 1013.58,
+"currency": "USD",
+"date": "2026-10-21T10:29"
+},
+{
+"id": "act-0093",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -2201.48,
+"currency": "USD",
+"date": "2026-10-21T08:45"
+},
+{
+"id": "act-0281",
+"merchant": "TelOne",
+"note": "Transfer sent",
+"amount": -2180.94,
+"currency": "USD",
+"date": "2026-10-21T03:41"
+},
+{
+"id": "act-0284",
+"merchant": "Harare City Council",
+"note": "Online purchase",
+"amount": -1318.96,
+"currency": "USD",
+"date": "2026-10-20T17:50"
+},
+{
+"id": "act-0391",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": -703.97,
+"currency": "USD",
+"date": "2026-10-20T17:13"
+},
+{
+"id": "act-0149",
+"merchant": "Harare International Airport",
+"note": "Bill payment",
+"amount": -1895.34,
+"currency": "USD",
+"date": "2026-10-20T16:56"
+},
+{
+"id": "act-0175",
+"merchant": "Rainbow Towers",
+"note": "Wallet top-up",
+"amount": 1541.17,
+"currency": "USD",
+"date": "2026-10-20T15:04"
+},
+{
+"id": "act-0649",
+"merchant": "OK Supermarket",
+"note": "Airtime purchase",
+"amount": -868.05,
+"currency": "USD",
+"date": "2026-10-20T12:58"
+},
+{
+"id": "act-0234",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -595.36,
+"currency": "USD",
+"date": "2026-10-20T11:56"
+},
+{
+"id": "act-0736",
+"merchant": "Baker's Inn",
+"note": "Wallet top-up",
+"amount": -2193.9,
+"currency": "USD",
+"date": "2026-10-20T03:11"
+},
+{
+"id": "act-0617",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": -32.02,
+"currency": "USD",
+"date": "2026-10-19T19:28"
+},
+{
+"id": "act-0121",
+"merchant": "TelOne",
+"note": "Cash withdrawal",
+"amount": -695.25,
+"currency": "USD",
+"date": "2026-10-19T18:45"
+},
+{
+"id": "act-0204",
+"merchant": "Harare City Council",
+"note": "Card purchase",
+"amount": -2317.12,
+"currency": "USD",
+"date": "2026-10-19T15:12"
+},
+{
+"id": "act-0275",
+"merchant": "TelOne",
+"note": "Airtime purchase",
+"amount": -2338.07,
+"currency": "USD",
+"date": "2026-10-19T14:15"
+},
+{
+"id": "act-0521",
+"merchant": "Rainbow Towers",
+"note": "Subscription payment",
+"amount": -847.18,
+"currency": "USD",
+"date": "2026-10-19T14:14"
+},
+{
+"id": "act-0158",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -2363.96,
+"currency": "USD",
+"date": "2026-10-19T10:56"
+},
+{
+"id": "act-0448",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -327.18,
+"currency": "USD",
+"date": "2026-10-19T10:32"
+},
+{
+"id": "act-0227",
+"merchant": "City Parking",
+"note": "Bill payment",
+"amount": -1375.31,
+"currency": "USD",
+"date": "2026-10-19T04:37"
+},
+{
+"id": "act-0004",
+"merchant": "Rainbow Towers",
+"note": "Airtime purchase",
+"amount": 2123.37,
+"currency": "USD",
+"date": "2026-10-18T21:16"
+},
+{
+"id": "act-0021",
+"merchant": "National Railways of Zimbabwe",
+"note": "Card purchase",
+"amount": -402.15,
+"currency": "USD",
+"date": "2026-10-18T05:26"
+},
+{
+"id": "act-0717",
+"merchant": "Steward Bank Transfer",
+"note": "Cash withdrawal",
+"amount": -2054.37,
+"currency": "USD",
+"date": "2026-10-18T03:54"
+},
+{
+"id": "act-0011",
+"merchant": "Zimpost",
+"note": "Bill payment",
+"amount": -1401.71,
+"currency": "USD",
+"date": "2026-10-17T14:31"
+},
+{
+"id": "act-0865",
+"merchant": "Baker's Inn",
+"note": "Wallet top-up",
+"amount": -851.04,
+"currency": "USD",
+"date": "2026-10-17T09:15"
+},
+{
+"id": "act-0456",
+"merchant": "City Parking",
+"note": "Transfer received",
+"amount": -1392.19,
+"currency": "USD",
+"date": "2026-10-17T08:32"
+},
+{
+"id": "act-0339",
+"merchant": "National Railways of Zimbabwe",
+"note": "Subscription payment",
+"amount": -1502.8,
+"currency": "USD",
+"date": "2026-10-17T05:40"
+},
+{
+"id": "act-0533",
+"merchant": "Rainbow Towers",
+"note": "Transfer sent",
+"amount": -1848.31,
+"currency": "USD",
+"date": "2026-10-17T01:22"
+},
+{
+"id": "act-0024",
+"merchant": "National Railways of Zimbabwe",
+"note": "Online purchase",
+"amount": -338.07,
+"currency": "USD",
+"date": "2026-10-17T00:44"
+},
+{
+"id": "act-0236",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -475.57,
+"currency": "USD",
+"date": "2026-10-16T20:14"
+},
+{
+"id": "act-0893",
+"merchant": "Harare City Council",
+"note": "Refund",
+"amount": -890.56,
+"currency": "USD",
+"date": "2026-10-16T17:24"
+},
+{
+"id": "act-0264",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -1581.23,
+"currency": "USD",
+"date": "2026-10-16T11:16"
+},
+{
+"id": "act-0610",
+"merchant": "OK Supermarket",
+"note": "Card purchase",
+"amount": 1702.41,
+"currency": "USD",
+"date": "2026-10-16T10:53"
+},
+{
+"id": "act-0526",
+"merchant": "Fuel Depot",
+"note": "Airtime purchase",
+"amount": -910.64,
+"currency": "USD",
+"date": "2026-10-16T01:20"
+},
+{
+"id": "act-0438",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Bill payment",
+"amount": -1396.84,
+"currency": "USD",
+"date": "2026-10-15T21:40"
+},
+{
+"id": "act-0585",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": -718.53,
+"currency": "USD",
+"date": "2026-10-15T19:24"
+},
+{
+"id": "act-0943",
+"merchant": "ZESA Prepaid",
+"note": "Bill payment",
+"amount": -1651.17,
+"currency": "USD",
+"date": "2026-10-15T15:24"
+},
+{
+"id": "act-0071",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -1341.51,
+"currency": "USD",
+"date": "2026-10-15T10:18"
+},
+{
+"id": "act-0226",
+"merchant": "Econet Airtime",
+"note": "Subscription payment",
+"amount": -1874.03,
+"currency": "USD",
+"date": "2026-10-14T11:58"
+},
+{
+"id": "act-0424",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Online purchase",
+"amount": -2217.97,
+"currency": "USD",
+"date": "2026-10-14T11:08"
+},
+{
+"id": "act-0504",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer sent",
+"amount": -1004.8,
+"currency": "USD",
+"date": "2026-10-14T09:38"
+},
+{
+"id": "act-0513",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": 931.59,
+"currency": "USD",
+"date": "2026-10-14T01:49"
+},
+{
+"id": "act-0184",
+"merchant": "ZESA Prepaid",
+"note": "Transfer sent",
+"amount": -1545.14,
+"currency": "USD",
+"date": "2026-10-13T21:44"
+},
+{
+"id": "act-0741",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": 1033.6,
+"currency": "USD",
+"date": "2026-10-13T17:31"
+},
+{
+"id": "act-0355",
+"merchant": "Rainbow Towers",
+"note": "Cash withdrawal",
+"amount": -161.29,
+"currency": "USD",
+"date": "2026-10-13T14:20"
+},
+{
+"id": "act-0470",
+"merchant": "Shoprite Harare",
+"note": "Transfer sent",
+"amount": -812.28,
+"currency": "USD",
+"date": "2026-10-13T10:53"
+},
+{
+"id": "act-0210",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -1305.36,
+"currency": "USD",
+"date": "2026-10-13T09:52"
+},
+{
+"id": "act-0584",
+"merchant": "ZESA Prepaid",
+"note": "Card purchase",
+"amount": -1279.66,
+"currency": "USD",
+"date": "2026-10-13T00:40"
+},
+{
+"id": "act-0764",
+"merchant": "Harare City Council",
+"note": "Subscription payment",
+"amount": -1439.47,
+"currency": "USD",
+"date": "2026-10-12T22:23"
+},
+{
+"id": "act-0632",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer sent",
+"amount": -2424.68,
+"currency": "USD",
+"date": "2026-10-12T21:16"
+},
+{
+"id": "act-0876",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Airtime purchase",
+"amount": -1763.34,
+"currency": "USD",
+"date": "2026-10-12T19:31"
+},
+{
+"id": "act-0868",
+"merchant": "ZESA Prepaid",
+"note": "Refund",
+"amount": -426.49,
+"currency": "USD",
+"date": "2026-10-12T07:11"
+},
+{
+"id": "act-0113",
+"merchant": "Shoprite Harare",
+"note": "Cash withdrawal",
+"amount": -778.09,
+"currency": "USD",
+"date": "2026-10-12T03:41"
+},
+{
+"id": "act-0989",
+"merchant": "Fuel Depot",
+"note": "Online purchase",
+"amount": -213.1,
+"currency": "USD",
+"date": "2026-10-12T03:01"
+},
+{
+"id": "act-0956",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -1364.52,
+"currency": "USD",
+"date": "2026-10-11T23:40"
+},
+{
+"id": "act-0404",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -1553.98,
+"currency": "USD",
+"date": "2026-10-11T23:17"
+},
+{
+"id": "act-0699",
+"merchant": "Zimpost",
+"note": "Online purchase",
+"amount": -437.55,
+"currency": "USD",
+"date": "2026-10-11T22:27"
+},
+{
+"id": "act-0233",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -49.29,
+"currency": "USD",
+"date": "2026-10-11T20:47"
+},
+{
+"id": "act-0702",
+"merchant": "National Railways of Zimbabwe",
+"note": "Bill payment",
+"amount": -2084.53,
+"currency": "USD",
+"date": "2026-10-11T07:21"
+},
+{
+"id": "act-0280",
+"merchant": "OK Supermarket",
+"note": "Refund",
+"amount": 337.92,
+"currency": "USD",
+"date": "2026-10-11T06:11"
+},
+{
+"id": "act-0852",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": -1868.01,
+"currency": "USD",
+"date": "2026-10-10T13:06"
+},
+{
+"id": "act-0539",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": -1684.11,
+"currency": "USD",
+"date": "2026-10-10T06:37"
+},
+{
+"id": "act-0111",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -828.69,
+"currency": "USD",
+"date": "2026-10-10T04:48"
+},
+{
+"id": "act-0427",
+"merchant": "Zimnat Insurance",
+"note": "Transfer sent",
+"amount": -1508.31,
+"currency": "USD",
+"date": "2026-10-09T23:29"
+},
+{
+"id": "act-0428",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": -1285.06,
+"currency": "USD",
+"date": "2026-10-09T12:40"
+},
+{
+"id": "act-0557",
+"merchant": "Steward Bank Transfer",
+"note": "Refund",
+"amount": -1587.41,
+"currency": "USD",
+"date": "2026-10-09T05:32"
+},
+{
+"id": "act-0178",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": -160.22,
+"currency": "USD",
+"date": "2026-10-08T14:53"
+},
+{
+"id": "act-0575",
+"merchant": "Econet Airtime",
+"note": "Cash withdrawal",
+"amount": -1932.79,
+"currency": "USD",
+"date": "2026-10-08T13:39"
+},
+{
+"id": "act-0534",
+"merchant": "Zimnat Insurance",
+"note": "Cash withdrawal",
+"amount": -266.94,
+"currency": "USD",
+"date": "2026-10-08T12:34"
+},
+{
+"id": "act-0064",
+"merchant": "ZESA Prepaid",
+"note": "Refund",
+"amount": -1011.26,
+"currency": "USD",
+"date": "2026-10-08T11:44"
+},
+{
+"id": "act-0588",
+"merchant": "Shoprite Harare",
+"note": "Transfer received",
+"amount": 1985.53,
+"currency": "USD",
+"date": "2026-10-08T07:59"
+},
+{
+"id": "act-0779",
+"merchant": "DStv Zimbabwe",
+"note": "Refund",
+"amount": -1425.44,
+"currency": "USD",
+"date": "2026-10-07T18:03"
+},
+{
+"id": "act-0657",
+"merchant": "National Railways of Zimbabwe",
+"note": "Wallet top-up",
+"amount": -1277.62,
+"currency": "USD",
+"date": "2026-10-07T15:40"
+},
+{
+"id": "act-0646",
+"merchant": "TM Pick n Pay",
+"note": "Transfer sent",
+"amount": -2036.12,
+"currency": "USD",
+"date": "2026-10-07T07:42"
+},
+{
+"id": "act-0671",
+"merchant": "TelOne",
+"note": "Online purchase",
+"amount": -1618.62,
+"currency": "USD",
+"date": "2026-10-07T01:53"
+},
+{
+"id": "act-0074",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": 1087.93,
+"currency": "USD",
+"date": "2026-10-07T00:15"
+},
+{
+"id": "act-0924",
+"merchant": "Pharmacy Central",
+"note": "Bill payment",
+"amount": -1615.18,
+"currency": "USD",
+"date": "2026-10-06T14:47"
+},
+{
+"id": "act-0824",
+"merchant": "Harare City Council",
+"note": "Cash withdrawal",
+"amount": -1280.39,
+"currency": "USD",
+"date": "2026-10-06T10:25"
+},
+{
+"id": "act-0065",
+"merchant": "Rainbow Towers",
+"note": "Wallet top-up",
+"amount": -1364.43,
+"currency": "USD",
+"date": "2026-10-06T02:37"
+},
+{
+"id": "act-0501",
+"merchant": "TM Pick n Pay",
+"note": "Transfer sent",
+"amount": -58.64,
+"currency": "USD",
+"date": "2026-10-05T21:03"
+},
+{
+"id": "act-0124",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -2423.47,
+"currency": "USD",
+"date": "2026-10-05T20:33"
+},
+{
+"id": "act-0587",
+"merchant": "City Parking",
+"note": "Card purchase",
+"amount": -13.73,
+"currency": "USD",
+"date": "2026-10-05T07:14"
+},
+{
+"id": "act-0257",
+"merchant": "ZESA Prepaid",
+"note": "Airtime purchase",
+"amount": -529.95,
+"currency": "USD",
+"date": "2026-10-05T06:04"
+},
+{
+"id": "act-0560",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": -456.94,
+"currency": "USD",
+"date": "2026-10-04T20:07"
+},
+{
+"id": "act-0025",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Refund",
+"amount": 556.71,
+"currency": "USD",
+"date": "2026-10-04T17:15"
+},
+{
+"id": "act-0864",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": -66.8,
+"currency": "USD",
+"date": "2026-10-04T10:04"
+},
+{
+"id": "act-0845",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -1711.91,
+"currency": "USD",
+"date": "2026-10-04T07:05"
+},
+{
+"id": "act-0854",
+"merchant": "Steward Bank Transfer",
+"note": "Wallet top-up",
+"amount": -2492.38,
+"currency": "USD",
+"date": "2026-10-04T03:12"
+},
+{
+"id": "act-0437",
+"merchant": "Steward Bank Transfer",
+"note": "Card purchase",
+"amount": -436.61,
+"currency": "USD",
+"date": "2026-10-02T20:08"
+},
+{
+"id": "act-0623",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -2334.87,
+"currency": "USD",
+"date": "2026-10-02T18:19"
+},
+{
+"id": "act-0537",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -524.93,
+"currency": "USD",
+"date": "2026-10-02T17:50"
+},
+{
+"id": "act-0314",
+"merchant": "Harare International Airport",
+"note": "Airtime purchase",
+"amount": -2023.08,
+"currency": "USD",
+"date": "2026-10-02T14:16"
+},
+{
+"id": "act-0873",
+"merchant": "TelOne",
+"note": "Transfer sent",
+"amount": -2314.05,
+"currency": "USD",
+"date": "2026-10-02T12:57"
+},
+{
+"id": "act-0049",
+"merchant": "Pharmacy Central",
+"note": "Transfer received",
+"amount": -715.44,
+"currency": "USD",
+"date": "2026-10-01T11:15"
+},
+{
+"id": "act-0653",
+"merchant": "Pharmacy Central",
+"note": "Airtime purchase",
+"amount": -917.43,
+"currency": "USD",
+"date": "2026-09-30T13:18"
+},
+{
+"id": "act-0565",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": -1014.85,
+"currency": "USD",
+"date": "2026-09-30T05:06"
+},
+{
+"id": "act-0959",
+"merchant": "Baker's Inn",
+"note": "Wallet top-up",
+"amount": -1625.21,
+"currency": "USD",
+"date": "2026-09-29T08:22"
+},
+{
+"id": "act-0038",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": -407.29,
+"currency": "USD",
+"date": "2026-09-29T01:57"
+},
+{
+"id": "act-0445",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -2087.32,
+"currency": "USD",
+"date": "2026-09-29T00:33"
+},
+{
+"id": "act-0434",
+"merchant": "Baker's Inn",
+"note": "Transfer received",
+"amount": -1993.8,
+"currency": "USD",
+"date": "2026-09-28T18:33"
+},
+{
+"id": "act-0510",
+"merchant": "DStv Zimbabwe",
+"note": "Card purchase",
+"amount": -69.82,
+"currency": "USD",
+"date": "2026-09-28T14:59"
+},
+{
+"id": "act-0701",
+"merchant": "Rainbow Towers",
+"note": "Online purchase",
+"amount": -2275.08,
+"currency": "USD",
+"date": "2026-09-28T11:07"
+},
+{
+"id": "act-0367",
+"merchant": "OK Supermarket",
+"note": "Card purchase",
+"amount": -821.8,
+"currency": "USD",
+"date": "2026-09-27T20:13"
+},
+{
+"id": "act-0677",
+"merchant": "Rainbow Towers",
+"note": "Bill payment",
+"amount": -14.16,
+"currency": "USD",
+"date": "2026-09-27T18:15"
+},
+{
+"id": "act-0243",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": 241.92,
+"currency": "USD",
+"date": "2026-09-27T14:08"
+},
+{
+"id": "act-0499",
+"merchant": "Steward Bank Transfer",
+"note": "Refund",
+"amount": -319.88,
+"currency": "USD",
+"date": "2026-09-27T12:52"
+},
+{
+"id": "act-0692",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": 988.02,
+"currency": "USD",
+"date": "2026-09-27T07:27"
+},
+{
+"id": "act-0624",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -2165.0,
+"currency": "USD",
+"date": "2026-09-27T06:06"
+},
+{
+"id": "act-0912",
+"merchant": "Harare City Council",
+"note": "Bill payment",
+"amount": -1235.0,
+"currency": "USD",
+"date": "2026-09-26T23:51"
+},
+{
+"id": "act-0642",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -2135.42,
+"currency": "USD",
+"date": "2026-09-26T19:13"
+},
+{
+"id": "act-0139",
+"merchant": "Baker's Inn",
+"note": "Subscription payment",
+"amount": -1449.19,
+"currency": "USD",
+"date": "2026-09-26T16:07"
+},
+{
+"id": "act-0530",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": 267.38,
+"currency": "USD",
+"date": "2026-09-26T09:50"
+},
+{
+"id": "act-0168",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -370.48,
+"currency": "USD",
+"date": "2026-09-26T08:05"
+},
+{
+"id": "act-0379",
+"merchant": "Fuel Depot",
+"note": "Card purchase",
+"amount": -1482.61,
+"currency": "USD",
+"date": "2026-09-26T06:41"
+},
+{
+"id": "act-0853",
+"merchant": "Rainbow Towers",
+"note": "Card purchase",
+"amount": -361.98,
+"currency": "USD",
+"date": "2026-09-26T03:58"
+},
+{
+"id": "act-0843",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": 1366.53,
+"currency": "USD",
+"date": "2026-09-25T17:34"
+},
+{
+"id": "act-0059",
+"merchant": "Shoprite Harare",
+"note": "Transfer received",
+"amount": 801.53,
+"currency": "USD",
+"date": "2026-09-25T16:46"
+},
+{
+"id": "act-0307",
+"merchant": "ZESA Prepaid",
+"note": "Online purchase",
+"amount": 697.57,
+"currency": "USD",
+"date": "2026-09-25T16:14"
+},
+{
+"id": "act-1000",
+"merchant": "Econet Airtime",
+"note": "Refund",
+"amount": -2043.53,
+"currency": "USD",
+"date": "2026-09-25T15:54"
+},
+{
+"id": "act-0008",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -1848.49,
+"currency": "USD",
+"date": "2026-09-25T14:11"
+},
+{
+"id": "act-0191",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -1128.9,
+"currency": "USD",
+"date": "2026-09-25T09:34"
+},
+{
+"id": "act-0746",
+"merchant": "Baker's Inn",
+"note": "Bill payment",
+"amount": -473.06,
+"currency": "USD",
+"date": "2026-09-25T08:08"
+},
+{
+"id": "act-0028",
+"merchant": "ZESA Prepaid",
+"note": "Airtime purchase",
+"amount": -1857.06,
+"currency": "USD",
+"date": "2026-09-25T05:56"
+},
+{
+"id": "act-0027",
+"merchant": "Econet Airtime",
+"note": "Card purchase",
+"amount": -887.77,
+"currency": "USD",
+"date": "2026-09-24T19:23"
+},
+{
+"id": "act-0850",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": -1589.05,
+"currency": "USD",
+"date": "2026-09-24T13:22"
+},
+{
+"id": "act-0511",
+"merchant": "Baker's Inn",
+"note": "Transfer received",
+"amount": -1389.37,
+"currency": "USD",
+"date": "2026-09-23T22:50"
+},
+{
+"id": "act-0814",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -2333.59,
+"currency": "USD",
+"date": "2026-09-23T20:44"
+},
+{
+"id": "act-0951",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": -1249.91,
+"currency": "USD",
+"date": "2026-09-23T14:36"
+},
+{
+"id": "act-0688",
+"merchant": "Steward Bank Transfer",
+"note": "Cash withdrawal",
+"amount": -166.28,
+"currency": "USD",
+"date": "2026-09-23T11:58"
+},
+{
+"id": "act-0451",
+"merchant": "Fuel Depot",
+"note": "Wallet top-up",
+"amount": -1040.48,
+"currency": "USD",
+"date": "2026-09-23T10:33"
+},
+{
+"id": "act-0081",
+"merchant": "Pharmacy Central",
+"note": "Airtime purchase",
+"amount": -204.61,
+"currency": "USD",
+"date": "2026-09-23T08:43"
+},
+{
+"id": "act-0674",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Online purchase",
+"amount": -937.71,
+"currency": "USD",
+"date": "2026-09-23T07:54"
+},
+{
+"id": "act-0072",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": 246.3,
+"currency": "USD",
+"date": "2026-09-23T04:17"
+},
+{
+"id": "act-0993",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -1099.32,
+"currency": "USD",
+"date": "2026-09-22T22:48"
+},
+{
+"id": "act-0919",
+"merchant": "Fuel Depot",
+"note": "Online purchase",
+"amount": 1488.41,
+"currency": "USD",
+"date": "2026-09-22T18:49"
+},
+{
+"id": "act-0947",
+"merchant": "TelOne",
+"note": "Cash withdrawal",
+"amount": -686.35,
+"currency": "USD",
+"date": "2026-09-22T18:29"
+},
+{
+"id": "act-0035",
+"merchant": "Rainbow Towers",
+"note": "Subscription payment",
+"amount": -2429.91,
+"currency": "USD",
+"date": "2026-09-22T16:50"
+},
+{
+"id": "act-0436",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Airtime purchase",
+"amount": 2269.8,
+"currency": "USD",
+"date": "2026-09-22T11:47"
+},
+{
+"id": "act-0160",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Airtime purchase",
+"amount": -2238.46,
+"currency": "USD",
+"date": "2026-09-22T09:36"
+},
+{
+"id": "act-0535",
+"merchant": "ZESA Prepaid",
+"note": "Refund",
+"amount": -1733.21,
+"currency": "USD",
+"date": "2026-09-22T07:54"
+},
+{
+"id": "act-0237",
+"merchant": "Harare City Council",
+"note": "Bill payment",
+"amount": -956.48,
+"currency": "USD",
+"date": "2026-09-22T07:32"
+},
+{
+"id": "act-0895",
+"merchant": "TM Pick n Pay",
+"note": "Bill payment",
+"amount": -1086.43,
+"currency": "USD",
+"date": "2026-09-22T06:37"
+},
+{
+"id": "act-0486",
+"merchant": "Harare International Airport",
+"note": "Card purchase",
+"amount": -273.99,
+"currency": "USD",
+"date": "2026-09-22T01:34"
+},
+{
+"id": "act-0976",
+"merchant": "Zimpost",
+"note": "Wallet top-up",
+"amount": -507.68,
+"currency": "USD",
+"date": "2026-09-21T23:29"
+},
+{
+"id": "act-0917",
+"merchant": "Econet Airtime",
+"note": "Cash withdrawal",
+"amount": -1052.21,
+"currency": "USD",
+"date": "2026-09-21T22:21"
+},
+{
+"id": "act-0319",
+"merchant": "ZESA Prepaid",
+"note": "Cash withdrawal",
+"amount": -287.83,
+"currency": "USD",
+"date": "2026-09-21T16:45"
+},
+{
+"id": "act-0138",
+"merchant": "TelOne",
+"note": "Bill payment",
+"amount": -1653.06,
+"currency": "USD",
+"date": "2026-09-21T16:15"
+},
+{
+"id": "act-0097",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Online purchase",
+"amount": -200.72,
+"currency": "USD",
+"date": "2026-09-20T11:54"
+},
+{
+"id": "act-0785",
+"merchant": "ZESA Prepaid",
+"note": "Online purchase",
+"amount": -1534.24,
+"currency": "USD",
+"date": "2026-09-20T10:00"
+},
+{
+"id": "act-0108",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Airtime purchase",
+"amount": -582.4,
+"currency": "USD",
+"date": "2026-09-20T07:41"
+},
+{
+"id": "act-0987",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Card purchase",
+"amount": -1452.22,
+"currency": "USD",
+"date": "2026-09-20T05:01"
+},
+{
+"id": "act-0655",
+"merchant": "Pharmacy Central",
+"note": "Refund",
+"amount": -1169.78,
+"currency": "USD",
+"date": "2026-09-20T03:58"
+},
+{
+"id": "act-0073",
+"merchant": "Harare City Council",
+"note": "Wallet top-up",
+"amount": -387.77,
+"currency": "USD",
+"date": "2026-09-19T19:30"
+},
+{
+"id": "act-0001",
+"merchant": "OK Supermarket",
+"note": "Wallet top-up",
+"amount": -67.06,
+"currency": "USD",
+"date": "2026-09-19T18:46"
+},
+{
+"id": "act-0369",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -604.48,
+"currency": "USD",
+"date": "2026-09-19T11:29"
+},
+{
+"id": "act-0014",
+"merchant": "Zimnat Insurance",
+"note": "Cash withdrawal",
+"amount": -376.02,
+"currency": "USD",
+"date": "2026-09-19T04:13"
+},
+{
+"id": "act-0856",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": -2273.69,
+"currency": "USD",
+"date": "2026-09-19T03:33"
+},
+{
+"id": "act-0057",
+"merchant": "TelOne",
+"note": "Wallet top-up",
+"amount": -2104.51,
+"currency": "USD",
+"date": "2026-09-18T16:43"
+},
+{
+"id": "act-0293",
+"merchant": "TelOne",
+"note": "Airtime purchase",
+"amount": -2266.85,
+"currency": "USD",
+"date": "2026-09-18T15:05"
+},
+{
+"id": "act-0804",
+"merchant": "TelOne",
+"note": "Cash withdrawal",
+"amount": -498.15,
+"currency": "USD",
+"date": "2026-09-18T11:24"
+},
+{
+"id": "act-0780",
+"merchant": "TM Pick n Pay",
+"note": "Transfer received",
+"amount": -321.21,
+"currency": "USD",
+"date": "2026-09-18T09:36"
+},
+{
+"id": "act-0527",
+"merchant": "Fuel Depot",
+"note": "Airtime purchase",
+"amount": -31.37,
+"currency": "USD",
+"date": "2026-09-18T04:16"
+},
+{
+"id": "act-0498",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": -2241.78,
+"currency": "USD",
+"date": "2026-09-18T02:54"
+},
+{
+"id": "act-0159",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": 1676.43,
+"currency": "USD",
+"date": "2026-09-18T00:31"
+},
+{
+"id": "act-0729",
+"merchant": "TM Pick n Pay",
+"note": "Refund",
+"amount": -2298.17,
+"currency": "USD",
+"date": "2026-09-17T23:16"
+},
+{
+"id": "act-0450",
+"merchant": "City Parking",
+"note": "Transfer sent",
+"amount": -246.18,
+"currency": "USD",
+"date": "2026-09-17T21:55"
+},
+{
+"id": "act-0967",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -192.65,
+"currency": "USD",
+"date": "2026-09-17T20:11"
+},
+{
+"id": "act-0163",
+"merchant": "OK Supermarket",
+"note": "Wallet top-up",
+"amount": -575.6,
+"currency": "USD",
+"date": "2026-09-17T19:17"
+},
+{
+"id": "act-0749",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Card purchase",
+"amount": -2060.2,
+"currency": "USD",
+"date": "2026-09-17T17:25"
+},
+{
+"id": "act-0661",
+"merchant": "Fuel Depot",
+"note": "Online purchase",
+"amount": -193.51,
+"currency": "USD",
+"date": "2026-09-17T09:25"
+},
+{
+"id": "act-0116",
+"merchant": "Harare International Airport",
+"note": "Wallet top-up",
+"amount": 484.79,
+"currency": "USD",
+"date": "2026-09-17T04:05"
+},
+{
+"id": "act-0870",
+"merchant": "TM Pick n Pay",
+"note": "Subscription payment",
+"amount": -533.26,
+"currency": "USD",
+"date": "2026-09-17T00:00"
+},
+{
+"id": "act-0713",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -1118.42,
+"currency": "USD",
+"date": "2026-09-16T19:44"
+},
+{
+"id": "act-0157",
+"merchant": "DStv Zimbabwe",
+"note": "Card purchase",
+"amount": -610.16,
+"currency": "USD",
+"date": "2026-09-16T16:31"
+},
+{
+"id": "act-0809",
+"merchant": "TM Pick n Pay",
+"note": "Subscription payment",
+"amount": -984.7,
+"currency": "USD",
+"date": "2026-09-16T15:37"
+},
+{
+"id": "act-0209",
+"merchant": "Pharmacy Central",
+"note": "Wallet top-up",
+"amount": -2013.06,
+"currency": "USD",
+"date": "2026-09-16T03:42"
+},
+{
+"id": "act-0594",
+"merchant": "Zimnat Insurance",
+"note": "Online purchase",
+"amount": -985.04,
+"currency": "USD",
+"date": "2026-09-16T01:11"
+},
+{
+"id": "act-0218",
+"merchant": "TelOne",
+"note": "Online purchase",
+"amount": -620.86,
+"currency": "USD",
+"date": "2026-09-16T00:48"
+},
+{
+"id": "act-0841",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": -2129.82,
+"currency": "USD",
+"date": "2026-09-15T10:04"
+},
+{
+"id": "act-0832",
+"merchant": "Harare International Airport",
+"note": "Online purchase",
+"amount": -1433.91,
+"currency": "USD",
+"date": "2026-09-15T02:25"
+},
+{
+"id": "act-0564",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -903.92,
+"currency": "USD",
+"date": "2026-09-15T02:13"
+},
+{
+"id": "act-0743",
+"merchant": "Zimnat Insurance",
+"note": "Bill payment",
+"amount": -854.61,
+"currency": "USD",
+"date": "2026-09-14T17:49"
+},
+{
+"id": "act-0881",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Online purchase",
+"amount": 1597.54,
+"currency": "USD",
+"date": "2026-09-14T17:27"
+},
+{
+"id": "act-0751",
+"merchant": "City Parking",
+"note": "Cash withdrawal",
+"amount": -1180.76,
+"currency": "USD",
+"date": "2026-09-14T16:37"
+},
+{
+"id": "act-0331",
+"merchant": "Econet Airtime",
+"note": "Subscription payment",
+"amount": -2454.71,
+"currency": "USD",
+"date": "2026-09-14T08:36"
+},
+{
+"id": "act-0531",
+"merchant": "Fuel Depot",
+"note": "Airtime purchase",
+"amount": -774.58,
+"currency": "USD",
+"date": "2026-09-14T05:54"
+},
+{
+"id": "act-0170",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": -967.72,
+"currency": "USD",
+"date": "2026-09-13T21:23"
+},
+{
+"id": "act-0771",
+"merchant": "Rainbow Towers",
+"note": "Transfer received",
+"amount": -2173.17,
+"currency": "USD",
+"date": "2026-09-13T14:55"
+},
+{
+"id": "act-0048",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -2462.84,
+"currency": "USD",
+"date": "2026-09-13T02:53"
+},
+{
+"id": "act-0006",
+"merchant": "ZESA Prepaid",
+"note": "Subscription payment",
+"amount": -942.54,
+"currency": "USD",
+"date": "2026-09-13T02:09"
+},
+{
+"id": "act-0286",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": -2488.05,
+"currency": "USD",
+"date": "2026-09-13T00:19"
+},
+{
+"id": "act-0062",
+"merchant": "Baker's Inn",
+"note": "Online purchase",
+"amount": -1523.48,
+"currency": "USD",
+"date": "2026-09-12T18:58"
+},
+{
+"id": "act-0735",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": -617.17,
+"currency": "USD",
+"date": "2026-09-12T18:47"
+},
+{
+"id": "act-0125",
+"merchant": "OK Supermarket",
+"note": "Wallet top-up",
+"amount": -1699.23,
+"currency": "USD",
+"date": "2026-09-12T16:08"
+},
+{
+"id": "act-0802",
+"merchant": "ZESA Prepaid",
+"note": "Wallet top-up",
+"amount": -2083.57,
+"currency": "USD",
+"date": "2026-09-12T15:27"
+},
+{
+"id": "act-0018",
+"merchant": "Pharmacy Central",
+"note": "Wallet top-up",
+"amount": -1784.82,
+"currency": "USD",
+"date": "2026-09-12T07:11"
+},
+{
+"id": "act-0010",
+"merchant": "Fuel Depot",
+"note": "Online purchase",
+"amount": -932.82,
+"currency": "USD",
+"date": "2026-09-12T05:16"
+},
+{
+"id": "act-0640",
+"merchant": "TelOne",
+"note": "Bill payment",
+"amount": -1758.53,
+"currency": "USD",
+"date": "2026-09-12T05:12"
+},
+{
+"id": "act-0102",
+"merchant": "Econet Airtime",
+"note": "Wallet top-up",
+"amount": 1143.33,
+"currency": "USD",
+"date": "2026-09-11T18:40"
+},
+{
+"id": "act-0554",
+"merchant": "City Parking",
+"note": "Card purchase",
+"amount": -130.71,
+"currency": "USD",
+"date": "2026-09-11T16:03"
+},
+{
+"id": "act-0472",
+"merchant": "Baker's Inn",
+"note": "Card purchase",
+"amount": -976.33,
+"currency": "USD",
+"date": "2026-09-11T15:14"
+},
+{
+"id": "act-0772",
+"merchant": "Steward Bank Transfer",
+"note": "Wallet top-up",
+"amount": -747.76,
+"currency": "USD",
+"date": "2026-09-11T14:34"
+},
+{
+"id": "act-0734",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -824.29,
+"currency": "USD",
+"date": "2026-09-11T12:49"
+},
+{
+"id": "act-0101",
+"merchant": "Zimnat Insurance",
+"note": "Subscription payment",
+"amount": -1925.1,
+"currency": "USD",
+"date": "2026-09-11T04:21"
+},
+{
+"id": "act-0318",
+"merchant": "Zimnat Insurance",
+"note": "Bill payment",
+"amount": -562.45,
+"currency": "USD",
+"date": "2026-09-10T19:01"
+},
+{
+"id": "act-0127",
+"merchant": "Zimnat Insurance",
+"note": "Subscription payment",
+"amount": -1835.8,
+"currency": "USD",
+"date": "2026-09-10T10:28"
+},
+{
+"id": "act-0166",
+"merchant": "TelOne",
+"note": "Bill payment",
+"amount": -1393.09,
+"currency": "USD",
+"date": "2026-09-10T08:07"
+},
+{
+"id": "act-0954",
+"merchant": "DStv Zimbabwe",
+"note": "Bill payment",
+"amount": 1601.85,
+"currency": "USD",
+"date": "2026-09-10T07:39"
+},
+{
+"id": "act-0242",
+"merchant": "National Railways of Zimbabwe",
+"note": "Transfer sent",
+"amount": 221.37,
+"currency": "USD",
+"date": "2026-09-10T06:32"
+},
+{
+"id": "act-0388",
+"merchant": "TM Pick n Pay",
+"note": "Subscription payment",
+"amount": -2029.32,
+"currency": "USD",
+"date": "2026-09-10T01:10"
+},
+{
+"id": "act-0315",
+"merchant": "Baker's Inn",
+"note": "Online purchase",
+"amount": -915.86,
+"currency": "USD",
+"date": "2026-09-10T00:42"
+},
+{
+"id": "act-0986",
+"merchant": "Rainbow Towers",
+"note": "Transfer sent",
+"amount": -881.0,
+"currency": "USD",
+"date": "2026-09-09T21:51"
+},
+{
+"id": "act-0283",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Online purchase",
+"amount": -516.09,
+"currency": "USD",
+"date": "2026-09-09T16:52"
+},
+{
+"id": "act-0945",
+"merchant": "DStv Zimbabwe",
+"note": "Card purchase",
+"amount": -348.94,
+"currency": "USD",
+"date": "2026-09-09T10:06"
+},
+{
+"id": "act-0568",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": 1869.9,
+"currency": "USD",
+"date": "2026-09-09T09:33"
+},
+{
+"id": "act-0792",
+"merchant": "Harare City Council",
+"note": "Cash withdrawal",
+"amount": 850.0,
+"currency": "USD",
+"date": "2026-09-09T09:05"
+},
+{
+"id": "act-0349",
+"merchant": "Baker's Inn",
+"note": "Card purchase",
+"amount": -1209.0,
+"currency": "USD",
+"date": "2026-09-09T06:48"
+},
+{
+"id": "act-0812",
+"merchant": "Zimnat Insurance",
+"note": "Cash withdrawal",
+"amount": -2024.0,
+"currency": "USD",
+"date": "2026-09-09T04:02"
+},
+{
+"id": "act-0009",
+"merchant": "City Parking",
+"note": "Transfer sent",
+"amount": -2272.93,
+"currency": "USD",
+"date": "2026-09-08T11:31"
+},
+{
+"id": "act-0033",
+"merchant": "Econet Airtime",
+"note": "Wallet top-up",
+"amount": -368.97,
+"currency": "USD",
+"date": "2026-09-08T07:31"
+},
+{
+"id": "act-0313",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": 505.5,
+"currency": "USD",
+"date": "2026-09-08T03:25"
+},
+{
+"id": "act-0105",
+"merchant": "Harare City Council",
+"note": "Bill payment",
+"amount": -2092.96,
+"currency": "USD",
+"date": "2026-09-07T22:04"
+},
+{
+"id": "act-0176",
+"merchant": "City Parking",
+"note": "Transfer received",
+"amount": -1615.39,
+"currency": "USD",
+"date": "2026-09-07T21:58"
+},
+{
+"id": "act-0694",
+"merchant": "OK Supermarket",
+"note": "Transfer sent",
+"amount": -604.4,
+"currency": "USD",
+"date": "2026-09-07T12:47"
+},
+{
+"id": "act-0656",
+"merchant": "National Railways of Zimbabwe",
+"note": "Airtime purchase",
+"amount": -1013.05,
+"currency": "USD",
+"date": "2026-09-06T20:59"
+},
+{
+"id": "act-0123",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": -87.06,
+"currency": "USD",
+"date": "2026-09-06T20:16"
+},
+{
+"id": "act-0958",
+"merchant": "Steward Bank Transfer",
+"note": "Card purchase",
+"amount": -922.97,
+"currency": "USD",
+"date": "2026-09-06T16:44"
+},
+{
+"id": "act-0906",
+"merchant": "Econet Airtime",
+"note": "Transfer sent",
+"amount": -712.04,
+"currency": "USD",
+"date": "2026-09-06T16:24"
+},
+{
+"id": "act-0700",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -2304.45,
+"currency": "USD",
+"date": "2026-09-06T14:55"
+},
+{
+"id": "act-0834",
+"merchant": "Harare City Council",
+"note": "Bill payment",
+"amount": -671.16,
+"currency": "USD",
+"date": "2026-09-06T10:48"
+},
+{
+"id": "act-0115",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": 270.42,
+"currency": "USD",
+"date": "2026-09-06T07:30"
+},
+{
+"id": "act-0810",
+"merchant": "Shoprite Harare",
+"note": "Cash withdrawal",
+"amount": 2.01,
+"currency": "USD",
+"date": "2026-09-06T06:22"
+},
+{
+"id": "act-0046",
+"merchant": "TM Pick n Pay",
+"note": "Cash withdrawal",
+"amount": -2306.45,
+"currency": "USD",
+"date": "2026-09-06T02:50"
+},
+{
+"id": "act-0903",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -842.66,
+"currency": "USD",
+"date": "2026-09-05T13:43"
+},
+{
+"id": "act-0754",
+"merchant": "OK Supermarket",
+"note": "Transfer sent",
+"amount": -2333.61,
+"currency": "USD",
+"date": "2026-09-05T13:31"
+},
+{
+"id": "act-0322",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Card purchase",
+"amount": -1253.1,
+"currency": "USD",
+"date": "2026-09-05T07:40"
+},
+{
+"id": "act-0152",
+"merchant": "Fuel Depot",
+"note": "Refund",
+"amount": -616.93,
+"currency": "USD",
+"date": "2026-09-05T06:46"
+},
+{
+"id": "act-0830",
+"merchant": "Pharmacy Central",
+"note": "Wallet top-up",
+"amount": -2278.88,
+"currency": "USD",
+"date": "2026-09-05T05:00"
+},
+{
+"id": "act-0643",
+"merchant": "ZESA Prepaid",
+"note": "Refund",
+"amount": -1340.85,
+"currency": "USD",
+"date": "2026-09-05T04:16"
+},
+{
+"id": "act-0137",
+"merchant": "Harare International Airport",
+"note": "Wallet top-up",
+"amount": -1441.24,
+"currency": "USD",
+"date": "2026-09-05T01:32"
+},
+{
+"id": "act-0931",
+"merchant": "OK Supermarket",
+"note": "Transfer sent",
+"amount": -2203.41,
+"currency": "USD",
+"date": "2026-09-04T21:05"
+},
+{
+"id": "act-0432",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": -722.01,
+"currency": "USD",
+"date": "2026-09-04T20:50"
+},
+{
+"id": "act-0126",
+"merchant": "Baker's Inn",
+"note": "Subscription payment",
+"amount": -436.45,
+"currency": "USD",
+"date": "2026-09-04T20:32"
+},
+{
+"id": "act-0973",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer sent",
+"amount": 212.41,
+"currency": "USD",
+"date": "2026-09-04T09:19"
+},
+{
+"id": "act-0883",
+"merchant": "Shoprite Harare",
+"note": "Wallet top-up",
+"amount": -2317.97,
+"currency": "USD",
+"date": "2026-09-04T05:48"
+},
+{
+"id": "act-0636",
+"merchant": "City Parking",
+"note": "Transfer sent",
+"amount": -528.11,
+"currency": "USD",
+"date": "2026-09-04T04:17"
+},
+{
+"id": "act-0684",
+"merchant": "TM Pick n Pay",
+"note": "Cash withdrawal",
+"amount": 586.88,
+"currency": "USD",
+"date": "2026-09-04T01:52"
+},
+{
+"id": "act-0395",
+"merchant": "Zimpost",
+"note": "Wallet top-up",
+"amount": -2265.68,
+"currency": "USD",
+"date": "2026-09-03T18:34"
+},
+{
+"id": "act-0626",
+"merchant": "National Railways of Zimbabwe",
+"note": "Airtime purchase",
+"amount": -896.34,
+"currency": "USD",
+"date": "2026-09-03T17:25"
+},
+{
+"id": "act-0836",
+"merchant": "Zimpost",
+"note": "Transfer received",
+"amount": -2267.16,
+"currency": "USD",
+"date": "2026-09-03T12:05"
+},
+{
+"id": "act-0878",
+"merchant": "OK Supermarket",
+"note": "Wallet top-up",
+"amount": -2212.18,
+"currency": "USD",
+"date": "2026-09-03T10:30"
+},
+{
+"id": "act-0769",
+"merchant": "Econet Airtime",
+"note": "Card purchase",
+"amount": -2009.18,
+"currency": "USD",
+"date": "2026-09-03T09:22"
+},
+{
+"id": "act-0007",
+"merchant": "Harare City Council",
+"note": "Airtime purchase",
+"amount": -2419.24,
+"currency": "USD",
+"date": "2026-09-03T07:07"
+},
+{
+"id": "act-0728",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -1465.91,
+"currency": "USD",
+"date": "2026-09-02T22:39"
+},
+{
+"id": "act-0523",
+"merchant": "TelOne",
+"note": "Card purchase",
+"amount": 805.81,
+"currency": "USD",
+"date": "2026-09-02T20:52"
+},
+{
+"id": "act-0961",
+"merchant": "Fuel Depot",
+"note": "Subscription payment",
+"amount": -1825.11,
+"currency": "USD",
+"date": "2026-09-02T19:31"
+},
+{
+"id": "act-0334",
+"merchant": "Harare City Council",
+"note": "Transfer received",
+"amount": -1811.05,
+"currency": "USD",
+"date": "2026-09-02T16:37"
+},
+{
+"id": "act-0667",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -359.01,
+"currency": "USD",
+"date": "2026-09-02T16:20"
+},
+{
+"id": "act-0641",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": 385.35,
+"currency": "USD",
+"date": "2026-09-02T15:47"
+},
+{
+"id": "act-0390",
+"merchant": "Econet Airtime",
+"note": "Wallet top-up",
+"amount": 226.14,
+"currency": "USD",
+"date": "2026-09-02T13:09"
+},
+{
+"id": "act-0574",
+"merchant": "Rainbow Towers",
+"note": "Refund",
+"amount": -1719.59,
+"currency": "USD",
+"date": "2026-09-02T11:44"
+},
+{
+"id": "act-0604",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -1198.84,
+"currency": "USD",
+"date": "2026-09-02T07:44"
+},
+{
+"id": "act-0325",
+"merchant": "Harare City Council",
+"note": "Wallet top-up",
+"amount": -2299.82,
+"currency": "USD",
+"date": "2026-09-01T12:24"
+},
+{
+"id": "act-0020",
+"merchant": "National Railways of Zimbabwe",
+"note": "Online purchase",
+"amount": -1332.35,
+"currency": "USD",
+"date": "2026-09-01T12:07"
+},
+{
+"id": "act-0085",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": 16.95,
+"currency": "USD",
+"date": "2026-09-01T10:12"
+},
+{
+"id": "act-0572",
+"merchant": "OK Supermarket",
+"note": "Cash withdrawal",
+"amount": -2259.84,
+"currency": "USD",
+"date": "2026-09-01T09:48"
+},
+{
+"id": "act-0783",
+"merchant": "City Parking",
+"note": "Card purchase",
+"amount": -665.54,
+"currency": "USD",
+"date": "2026-09-01T09:48"
+},
+{
+"id": "act-0497",
+"merchant": "TelOne",
+"note": "Card purchase",
+"amount": -1347.5,
+"currency": "USD",
+"date": "2026-09-01T08:44"
+},
+{
+"id": "act-0974",
+"merchant": "Zimpost",
+"note": "Wallet top-up",
+"amount": -1008.56,
+"currency": "USD",
+"date": "2026-09-01T08:16"
+},
+{
+"id": "act-0304",
+"merchant": "Pharmacy Central",
+"note": "Cash withdrawal",
+"amount": -427.48,
+"currency": "USD",
+"date": "2026-09-01T05:23"
+},
+{
+"id": "act-0811",
+"merchant": "Steward Bank Transfer",
+"note": "Airtime purchase",
+"amount": -2335.43,
+"currency": "USD",
+"date": "2026-08-31T20:46"
+},
+{
+"id": "act-0650",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": -2029.6,
+"currency": "USD",
+"date": "2026-08-31T13:29"
+},
+{
+"id": "act-0665",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -761.28,
+"currency": "USD",
+"date": "2026-08-31T12:22"
+},
+{
+"id": "act-0569",
+"merchant": "National Railways of Zimbabwe",
+"note": "Online purchase",
+"amount": -662.09,
+"currency": "USD",
+"date": "2026-08-31T05:17"
+},
+{
+"id": "act-0406",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer sent",
+"amount": -1765.67,
+"currency": "USD",
+"date": "2026-08-31T00:45"
+},
+{
+"id": "act-0221",
+"merchant": "DStv Zimbabwe",
+"note": "Online purchase",
+"amount": -180.5,
+"currency": "USD",
+"date": "2026-08-31T00:10"
+},
+{
+"id": "act-0482",
+"merchant": "Harare City Council",
+"note": "Transfer received",
+"amount": -968.59,
+"currency": "USD",
+"date": "2026-08-30T15:13"
+},
+{
+"id": "act-0942",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Bill payment",
+"amount": -440.61,
+"currency": "USD",
+"date": "2026-08-30T14:14"
+},
+{
+"id": "act-0495",
+"merchant": "Harare City Council",
+"note": "Card purchase",
+"amount": -414.67,
+"currency": "USD",
+"date": "2026-08-30T12:08"
+},
+{
+"id": "act-0860",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Subscription payment",
+"amount": -1153.76,
+"currency": "USD",
+"date": "2026-08-30T10:11"
+},
+{
+"id": "act-0827",
+"merchant": "City Parking",
+"note": "Online purchase",
+"amount": -1558.31,
+"currency": "USD",
+"date": "2026-08-30T07:50"
+},
+{
+"id": "act-0110",
+"merchant": "Econet Airtime",
+"note": "Wallet top-up",
+"amount": -1843.99,
+"currency": "USD",
+"date": "2026-08-29T17:44"
+},
+{
+"id": "act-0333",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -1752.06,
+"currency": "USD",
+"date": "2026-08-29T15:50"
+},
+{
+"id": "act-0579",
+"merchant": "Pharmacy Central",
+"note": "Airtime purchase",
+"amount": 586.94,
+"currency": "USD",
+"date": "2026-08-29T13:34"
+},
+{
+"id": "act-0766",
+"merchant": "Rainbow Towers",
+"note": "Bill payment",
+"amount": -2110.99,
+"currency": "USD",
+"date": "2026-08-29T06:37"
+},
+{
+"id": "act-0392",
+"merchant": "City Parking",
+"note": "Bill payment",
+"amount": -280.81,
+"currency": "USD",
+"date": "2026-08-29T03:32"
+},
+{
+"id": "act-0494",
+"merchant": "DStv Zimbabwe",
+"note": "Wallet top-up",
+"amount": -2020.89,
+"currency": "USD",
+"date": "2026-08-29T03:31"
+},
+{
+"id": "act-0894",
+"merchant": "Pharmacy Central",
+"note": "Card purchase",
+"amount": -1561.75,
+"currency": "USD",
+"date": "2026-08-29T03:15"
+},
+{
+"id": "act-0365",
+"merchant": "City Parking",
+"note": "Cash withdrawal",
+"amount": -1400.43,
+"currency": "USD",
+"date": "2026-08-29T02:44"
+},
+{
+"id": "act-0200",
+"merchant": "Pharmacy Central",
+"note": "Airtime purchase",
+"amount": -717.86,
+"currency": "USD",
+"date": "2026-08-28T21:02"
+},
+{
+"id": "act-0238",
+"merchant": "Harare International Airport",
+"note": "Transfer received",
+"amount": -614.92,
+"currency": "USD",
+"date": "2026-08-28T17:09"
+},
+{
+"id": "act-0765",
+"merchant": "City Parking",
+"note": "Subscription payment",
+"amount": -1373.71,
+"currency": "USD",
+"date": "2026-08-28T16:02"
+},
+{
+"id": "act-0222",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -924.09,
+"currency": "USD",
+"date": "2026-08-28T10:31"
+},
+{
+"id": "act-0555",
+"merchant": "Harare International Airport",
+"note": "Wallet top-up",
+"amount": 2144.22,
+"currency": "USD",
+"date": "2026-08-28T05:43"
+},
+{
+"id": "act-0096",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": -1518.48,
+"currency": "USD",
+"date": "2026-08-27T21:24"
+},
+{
+"id": "act-0589",
+"merchant": "Baker's Inn",
+"note": "Refund",
+"amount": -1819.53,
+"currency": "USD",
+"date": "2026-08-27T20:52"
+},
+{
+"id": "act-0902",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Bill payment",
+"amount": -1366.16,
+"currency": "USD",
+"date": "2026-08-27T17:59"
+},
+{
+"id": "act-0192",
+"merchant": "Pharmacy Central",
+"note": "Bill payment",
+"amount": 1091.99,
+"currency": "USD",
+"date": "2026-08-27T16:33"
+},
+{
+"id": "act-0644",
+"merchant": "ZESA Prepaid",
+"note": "Card purchase",
+"amount": 1093.5,
+"currency": "USD",
+"date": "2026-08-27T15:25"
+},
+{
+"id": "act-0309",
+"merchant": "OK Supermarket",
+"note": "Refund",
+"amount": -501.62,
+"currency": "USD",
+"date": "2026-08-27T07:34"
+},
+{
+"id": "act-0063",
+"merchant": "Harare City Council",
+"note": "Cash withdrawal",
+"amount": 907.69,
+"currency": "USD",
+"date": "2026-08-27T07:33"
+},
+{
+"id": "act-0270",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": -1389.44,
+"currency": "USD",
+"date": "2026-08-27T01:19"
+},
+{
+"id": "act-0013",
+"merchant": "Harare International Airport",
+"note": "Refund",
+"amount": -703.36,
+"currency": "USD",
+"date": "2026-08-26T23:47"
+},
+{
+"id": "act-0807",
+"merchant": "Pharmacy Central",
+"note": "Airtime purchase",
+"amount": -2448.66,
+"currency": "USD",
+"date": "2026-08-26T19:25"
+},
+{
+"id": "act-0738",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Bill payment",
+"amount": -2224.5,
+"currency": "USD",
+"date": "2026-08-26T17:29"
+},
+{
+"id": "act-0891",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": 1482.46,
+"currency": "USD",
+"date": "2026-08-26T16:25"
+},
+{
+"id": "act-0712",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": -984.61,
+"currency": "USD",
+"date": "2026-08-26T13:34"
+},
+{
+"id": "act-0756",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Bill payment",
+"amount": -902.29,
+"currency": "USD",
+"date": "2026-08-26T05:19"
+},
+{
+"id": "act-0651",
+"merchant": "Econet Airtime",
+"note": "Transfer sent",
+"amount": 192.55,
+"currency": "USD",
+"date": "2026-08-25T21:27"
+},
+{
+"id": "act-0245",
+"merchant": "Baker's Inn",
+"note": "Airtime purchase",
+"amount": -984.31,
+"currency": "USD",
+"date": "2026-08-25T14:01"
+},
+{
+"id": "act-0416",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Card purchase",
+"amount": -1894.16,
+"currency": "USD",
+"date": "2026-08-25T12:56"
+},
+{
+"id": "act-0353",
+"merchant": "Harare City Council",
+"note": "Airtime purchase",
+"amount": -2140.03,
+"currency": "USD",
+"date": "2026-08-25T12:24"
+},
+{
+"id": "act-0290",
+"merchant": "City Parking",
+"note": "Refund",
+"amount": -820.91,
+"currency": "USD",
+"date": "2026-08-25T09:14"
+},
+{
+"id": "act-0274",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": -2126.21,
+"currency": "USD",
+"date": "2026-08-25T06:18"
+},
+{
+"id": "act-0547",
+"merchant": "Fuel Depot",
+"note": "Wallet top-up",
+"amount": -2188.06,
+"currency": "USD",
+"date": "2026-08-25T05:02"
+},
+{
+"id": "act-0618",
+"merchant": "Pharmacy Central",
+"note": "Bill payment",
+"amount": -197.75,
+"currency": "USD",
+"date": "2026-08-24T22:45"
+},
+{
+"id": "act-0795",
+"merchant": "Fuel Depot",
+"note": "Cash withdrawal",
+"amount": -2035.78,
+"currency": "USD",
+"date": "2026-08-24T21:14"
+},
+{
+"id": "act-0364",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Refund",
+"amount": -1041.24,
+"currency": "USD",
+"date": "2026-08-24T14:11"
+},
+{
+"id": "act-0633",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": -272.96,
+"currency": "USD",
+"date": "2026-08-24T12:28"
+},
+{
+"id": "act-0797",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -847.17,
+"currency": "USD",
+"date": "2026-08-24T10:53"
+},
+{
+"id": "act-0070",
+"merchant": "TM Pick n Pay",
+"note": "Subscription payment",
+"amount": -2061.31,
+"currency": "USD",
+"date": "2026-08-24T09:31"
+},
+{
+"id": "act-0637",
+"merchant": "Baker's Inn",
+"note": "Airtime purchase",
+"amount": -1322.42,
+"currency": "USD",
+"date": "2026-08-24T08:15"
+},
+{
+"id": "act-0877",
+"merchant": "Zimpost",
+"note": "Wallet top-up",
+"amount": -245.62,
+"currency": "USD",
+"date": "2026-08-24T04:37"
+},
+{
+"id": "act-0782",
+"merchant": "ZESA Prepaid",
+"note": "Cash withdrawal",
+"amount": 1787.86,
+"currency": "USD",
+"date": "2026-08-24T02:50"
+},
+{
+"id": "act-0220",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": 1787.05,
+"currency": "USD",
+"date": "2026-08-24T01:05"
+},
+{
+"id": "act-0134",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -232.34,
+"currency": "USD",
+"date": "2026-08-24T00:53"
+},
+{
+"id": "act-0962",
+"merchant": "TelOne",
+"note": "Wallet top-up",
+"amount": -2018.32,
+"currency": "USD",
+"date": "2026-08-23T23:44"
+},
+{
+"id": "act-0808",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": -2004.76,
+"currency": "USD",
+"date": "2026-08-23T23:22"
+},
+{
+"id": "act-0518",
+"merchant": "Shoprite Harare",
+"note": "Transfer sent",
+"amount": -894.77,
+"currency": "USD",
+"date": "2026-08-23T22:57"
+},
+{
+"id": "act-0203",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Online purchase",
+"amount": -971.57,
+"currency": "USD",
+"date": "2026-08-23T15:11"
+},
+{
+"id": "act-0104",
+"merchant": "Harare International Airport",
+"note": "Transfer received",
+"amount": -76.73,
+"currency": "USD",
+"date": "2026-08-23T10:49"
+},
+{
+"id": "act-0189",
+"merchant": "Harare City Council",
+"note": "Cash withdrawal",
+"amount": -173.68,
+"currency": "USD",
+"date": "2026-08-23T09:36"
+},
+{
+"id": "act-0753",
+"merchant": "National Railways of Zimbabwe",
+"note": "Subscription payment",
+"amount": -2047.03,
+"currency": "USD",
+"date": "2026-08-23T09:17"
+},
+{
+"id": "act-0763",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": -1740.95,
+"currency": "USD",
+"date": "2026-08-23T08:05"
+},
+{
+"id": "act-0999",
+"merchant": "Steward Bank Transfer",
+"note": "Airtime purchase",
+"amount": -1892.61,
+"currency": "USD",
+"date": "2026-08-23T02:34"
+},
+{
+"id": "act-0548",
+"merchant": "DStv Zimbabwe",
+"note": "Cash withdrawal",
+"amount": -1459.97,
+"currency": "USD",
+"date": "2026-08-23T01:06"
+},
+{
+"id": "act-0491",
+"merchant": "TM Pick n Pay",
+"note": "Bill payment",
+"amount": 2429.06,
+"currency": "USD",
+"date": "2026-08-23T00:40"
+},
+{
+"id": "act-0090",
+"merchant": "Zimpost",
+"note": "Bill payment",
+"amount": -859.63,
+"currency": "USD",
+"date": "2026-08-22T19:39"
+},
+{
+"id": "act-0481",
+"merchant": "Zimnat Insurance",
+"note": "Subscription payment",
+"amount": 2029.25,
+"currency": "USD",
+"date": "2026-08-22T15:55"
+},
+{
+"id": "act-0263",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Bill payment",
+"amount": -843.53,
+"currency": "USD",
+"date": "2026-08-22T10:18"
+},
+{
+"id": "act-0181",
+"merchant": "OK Supermarket",
+"note": "Online purchase",
+"amount": -2132.86,
+"currency": "USD",
+"date": "2026-08-22T05:11"
+},
+{
+"id": "act-0607",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": -1740.44,
+"currency": "USD",
+"date": "2026-08-22T04:38"
+},
+{
+"id": "act-0844",
+"merchant": "Zimnat Insurance",
+"note": "Transfer sent",
+"amount": -1119.45,
+"currency": "USD",
+"date": "2026-08-21T23:32"
+},
+{
+"id": "act-0195",
+"merchant": "Baker's Inn",
+"note": "Refund",
+"amount": -1538.88,
+"currency": "USD",
+"date": "2026-08-21T20:18"
+},
+{
+"id": "act-0913",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -1029.3,
+"currency": "USD",
+"date": "2026-08-21T14:10"
+},
+{
+"id": "act-0888",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -2182.65,
+"currency": "USD",
+"date": "2026-08-21T13:07"
+},
+{
+"id": "act-0061",
+"merchant": "Baker's Inn",
+"note": "Bill payment",
+"amount": 1782.81,
+"currency": "USD",
+"date": "2026-08-21T08:59"
+},
+{
+"id": "act-0381",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -1311.84,
+"currency": "USD",
+"date": "2026-08-21T07:24"
+},
+{
+"id": "act-0941",
+"merchant": "City Parking",
+"note": "Bill payment",
+"amount": 1345.41,
+"currency": "USD",
+"date": "2026-08-21T05:34"
+},
+{
+"id": "act-0502",
+"merchant": "ZESA Prepaid",
+"note": "Subscription payment",
+"amount": -2374.1,
+"currency": "USD",
+"date": "2026-08-21T04:53"
+},
+{
+"id": "act-0678",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": -353.57,
+"currency": "USD",
+"date": "2026-08-21T04:04"
+},
+{
+"id": "act-0831",
+"merchant": "Zimnat Insurance",
+"note": "Transfer received",
+"amount": -1181.3,
+"currency": "USD",
+"date": "2026-08-21T02:47"
+},
+{
+"id": "act-0362",
+"merchant": "Shoprite Harare",
+"note": "Transfer received",
+"amount": -1258.2,
+"currency": "USD",
+"date": "2026-08-20T17:41"
+},
+{
+"id": "act-0887",
+"merchant": "Zimpost",
+"note": "Online purchase",
+"amount": -2012.22,
+"currency": "USD",
+"date": "2026-08-20T14:39"
+},
+{
+"id": "act-0839",
+"merchant": "Zimpost",
+"note": "Transfer sent",
+"amount": -2419.17,
+"currency": "USD",
+"date": "2026-08-20T12:29"
+},
+{
+"id": "act-0817",
+"merchant": "Rainbow Towers",
+"note": "Refund",
+"amount": 207.22,
+"currency": "USD",
+"date": "2026-08-20T05:38"
+},
+{
+"id": "act-0578",
+"merchant": "Fuel Depot",
+"note": "Transfer received",
+"amount": -2483.8,
+"currency": "USD",
+"date": "2026-08-19T19:19"
+},
+{
+"id": "act-0005",
+"merchant": "Fuel Depot",
+"note": "Refund",
+"amount": -409.08,
+"currency": "USD",
+"date": "2026-08-19T11:54"
+},
+{
+"id": "act-0328",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Online purchase",
+"amount": -1885.26,
+"currency": "USD",
+"date": "2026-08-19T07:10"
+},
+{
+"id": "act-0446",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer sent",
+"amount": 847.87,
+"currency": "USD",
+"date": "2026-08-19T02:25"
+},
+{
+"id": "act-0629",
+"merchant": "Rainbow Towers",
+"note": "Card purchase",
+"amount": 2163.01,
+"currency": "USD",
+"date": "2026-08-19T00:54"
+},
+{
+"id": "act-0787",
+"merchant": "ZESA Prepaid",
+"note": "Card purchase",
+"amount": -1312.0,
+"currency": "USD",
+"date": "2026-08-18T20:01"
+},
+{
+"id": "act-0255",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": -351.22,
+"currency": "USD",
+"date": "2026-08-18T19:08"
+},
+{
+"id": "act-0907",
+"merchant": "TM Pick n Pay",
+"note": "Card purchase",
+"amount": -817.75,
+"currency": "USD",
+"date": "2026-08-18T18:26"
+},
+{
+"id": "act-0167",
+"merchant": "Baker's Inn",
+"note": "Subscription payment",
+"amount": -2115.66,
+"currency": "USD",
+"date": "2026-08-18T18:09"
+},
+{
+"id": "act-0216",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": -1038.97,
+"currency": "USD",
+"date": "2026-08-18T11:46"
+},
+{
+"id": "act-0730",
+"merchant": "TM Pick n Pay",
+"note": "Subscription payment",
+"amount": -2019.92,
+"currency": "USD",
+"date": "2026-08-18T10:11"
+},
+{
+"id": "act-0918",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Refund",
+"amount": -1266.01,
+"currency": "USD",
+"date": "2026-08-18T01:47"
+},
+{
+"id": "act-0099",
+"merchant": "Rainbow Towers",
+"note": "Subscription payment",
+"amount": -182.26,
+"currency": "USD",
+"date": "2026-08-17T22:00"
+},
+{
+"id": "act-0733",
+"merchant": "Zimnat Insurance",
+"note": "Transfer sent",
+"amount": -754.61,
+"currency": "USD",
+"date": "2026-08-17T15:56"
+},
+{
+"id": "act-0312",
+"merchant": "City Parking",
+"note": "Bill payment",
+"amount": -1206.48,
+"currency": "USD",
+"date": "2026-08-17T12:26"
+},
+{
+"id": "act-0634",
+"merchant": "TM Pick n Pay",
+"note": "Transfer sent",
+"amount": -718.71,
+"currency": "USD",
+"date": "2026-08-17T08:42"
+},
+{
+"id": "act-0744",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": -707.73,
+"currency": "USD",
+"date": "2026-08-17T06:37"
+},
+{
+"id": "act-0940",
+"merchant": "Shoprite Harare",
+"note": "Subscription payment",
+"amount": -1608.54,
+"currency": "USD",
+"date": "2026-08-17T02:26"
+},
+{
+"id": "act-0453",
+"merchant": "Baker's Inn",
+"note": "Refund",
+"amount": -25.84,
+"currency": "USD",
+"date": "2026-08-17T02:08"
+},
+{
+"id": "act-0551",
+"merchant": "Rainbow Towers",
+"note": "Bill payment",
+"amount": -2061.28,
+"currency": "USD",
+"date": "2026-08-17T00:04"
+},
+{
+"id": "act-0316",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": 2349.68,
+"currency": "USD",
+"date": "2026-08-16T13:11"
+},
+{
+"id": "act-0282",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -2451.85,
+"currency": "USD",
+"date": "2026-08-16T06:27"
+},
+{
+"id": "act-0471",
+"merchant": "National Railways of Zimbabwe",
+"note": "Bill payment",
+"amount": -430.97,
+"currency": "USD",
+"date": "2026-08-16T00:27"
+},
+{
+"id": "act-0789",
+"merchant": "TM Pick n Pay",
+"note": "Transfer received",
+"amount": 1465.18,
+"currency": "USD",
+"date": "2026-08-15T19:09"
+},
+{
+"id": "act-0726",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": 1905.02,
+"currency": "USD",
+"date": "2026-08-15T13:38"
+},
+{
+"id": "act-0885",
+"merchant": "Steward Bank Transfer",
+"note": "Card purchase",
+"amount": -1086.88,
+"currency": "USD",
+"date": "2026-08-15T00:25"
+},
+{
+"id": "act-0265",
+"merchant": "Rainbow Towers",
+"note": "Bill payment",
+"amount": 112.53,
+"currency": "USD",
+"date": "2026-08-14T00:21"
+},
+{
+"id": "act-0892",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -1515.11,
+"currency": "USD",
+"date": "2026-08-13T16:56"
+},
+{
+"id": "act-0394",
+"merchant": "Fuel Depot",
+"note": "Online purchase",
+"amount": -272.27,
+"currency": "USD",
+"date": "2026-08-13T13:25"
+},
+{
+"id": "act-0211",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": -1312.9,
+"currency": "USD",
+"date": "2026-08-13T11:56"
+},
+{
+"id": "act-0409",
+"merchant": "Harare City Council",
+"note": "Card purchase",
+"amount": -288.2,
+"currency": "USD",
+"date": "2026-08-13T04:50"
+},
+{
+"id": "act-0840",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": -910.56,
+"currency": "USD",
+"date": "2026-08-13T01:20"
+},
+{
+"id": "act-0813",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -248.66,
+"currency": "USD",
+"date": "2026-08-12T23:51"
+},
+{
+"id": "act-0522",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer sent",
+"amount": -458.16,
+"currency": "USD",
+"date": "2026-08-12T13:46"
+},
+{
+"id": "act-0805",
+"merchant": "TM Pick n Pay",
+"note": "Refund",
+"amount": -1957.37,
+"currency": "USD",
+"date": "2026-08-12T04:17"
+},
+{
+"id": "act-0576",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer sent",
+"amount": 2377.9,
+"currency": "USD",
+"date": "2026-08-12T00:28"
+},
+{
+"id": "act-0612",
+"merchant": "Shoprite Harare",
+"note": "Transfer sent",
+"amount": -1604.04,
+"currency": "USD",
+"date": "2026-08-11T23:21"
+},
+{
+"id": "act-0687",
+"merchant": "Econet Airtime",
+"note": "Subscription payment",
+"amount": -1930.66,
+"currency": "USD",
+"date": "2026-08-11T21:58"
+},
+{
+"id": "act-0514",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Card purchase",
+"amount": 2114.93,
+"currency": "USD",
+"date": "2026-08-11T21:02"
+},
+{
+"id": "act-0474",
+"merchant": "Harare International Airport",
+"note": "Online purchase",
+"amount": -1302.12,
+"currency": "USD",
+"date": "2026-08-11T10:57"
+},
+{
+"id": "act-0561",
+"merchant": "Steward Bank Transfer",
+"note": "Bill payment",
+"amount": -1198.05,
+"currency": "USD",
+"date": "2026-08-11T08:15"
+},
+{
+"id": "act-0268",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Card purchase",
+"amount": -2042.33,
+"currency": "USD",
+"date": "2026-08-10T18:36"
+},
+{
+"id": "act-0177",
+"merchant": "City Parking",
+"note": "Cash withdrawal",
+"amount": 1167.24,
+"currency": "USD",
+"date": "2026-08-10T13:54"
+},
+{
+"id": "act-0866",
+"merchant": "National Railways of Zimbabwe",
+"note": "Refund",
+"amount": -1852.83,
+"currency": "USD",
+"date": "2026-08-10T11:55"
+},
+{
+"id": "act-0022",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": -1282.35,
+"currency": "USD",
+"date": "2026-08-10T11:04"
+},
+{
+"id": "act-0757",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": 712.56,
+"currency": "USD",
+"date": "2026-08-10T09:13"
+},
+{
+"id": "act-0676",
+"merchant": "Pharmacy Central",
+"note": "Refund",
+"amount": -1819.35,
+"currency": "USD",
+"date": "2026-08-09T23:09"
+},
+{
+"id": "act-0826",
+"merchant": "Steward Bank Transfer",
+"note": "Airtime purchase",
+"amount": -1762.44,
+"currency": "USD",
+"date": "2026-08-09T16:38"
+},
+{
+"id": "act-0691",
+"merchant": "Fuel Depot",
+"note": "Cash withdrawal",
+"amount": -988.89,
+"currency": "USD",
+"date": "2026-08-09T16:23"
+},
+{
+"id": "act-0301",
+"merchant": "OK Supermarket",
+"note": "Transfer received",
+"amount": 2085.27,
+"currency": "USD",
+"date": "2026-08-09T13:12"
+},
+{
+"id": "act-0198",
+"merchant": "DStv Zimbabwe",
+"note": "Online purchase",
+"amount": -2222.58,
+"currency": "USD",
+"date": "2026-08-08T21:53"
+},
+{
+"id": "act-0443",
+"merchant": "Harare International Airport",
+"note": "Airtime purchase",
+"amount": 1822.62,
+"currency": "USD",
+"date": "2026-08-08T09:31"
+},
+{
+"id": "act-0269",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": -1781.62,
+"currency": "USD",
+"date": "2026-08-07T18:37"
+},
+{
+"id": "act-0777",
+"merchant": "ZESA Prepaid",
+"note": "Airtime purchase",
+"amount": 2061.23,
+"currency": "USD",
+"date": "2026-08-07T14:31"
+},
+{
+"id": "act-0786",
+"merchant": "Fuel Depot",
+"note": "Transfer received",
+"amount": -1806.11,
+"currency": "USD",
+"date": "2026-08-07T14:11"
+},
+{
+"id": "act-0745",
+"merchant": "Zimpost",
+"note": "Bill payment",
+"amount": -553.39,
+"currency": "USD",
+"date": "2026-08-07T07:37"
+},
+{
+"id": "act-0194",
+"merchant": "OK Supermarket",
+"note": "Cash withdrawal",
+"amount": -1133.63,
+"currency": "USD",
+"date": "2026-08-07T04:09"
+},
+{
+"id": "act-0608",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": 2304.37,
+"currency": "USD",
+"date": "2026-08-07T04:08"
+},
+{
+"id": "act-0558",
+"merchant": "ZESA Prepaid",
+"note": "Cash withdrawal",
+"amount": -1992.46,
+"currency": "USD",
+"date": "2026-08-06T17:08"
+},
+{
+"id": "act-0389",
+"merchant": "TelOne",
+"note": "Online purchase",
+"amount": -934.23,
+"currency": "USD",
+"date": "2026-08-06T05:33"
+},
+{
+"id": "act-0960",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer sent",
+"amount": -2246.6,
+"currency": "USD",
+"date": "2026-08-06T01:18"
+},
+{
+"id": "act-0202",
+"merchant": "TM Pick n Pay",
+"note": "Airtime purchase",
+"amount": -1957.38,
+"currency": "USD",
+"date": "2026-08-05T23:34"
+},
+{
+"id": "act-0988",
+"merchant": "TelOne",
+"note": "Card purchase",
+"amount": -263.55,
+"currency": "USD",
+"date": "2026-08-05T23:11"
+},
+{
+"id": "act-0357",
+"merchant": "Zimnat Insurance",
+"note": "Subscription payment",
+"amount": -1071.72,
+"currency": "USD",
+"date": "2026-08-05T21:49"
+},
+{
+"id": "act-0145",
+"merchant": "Pharmacy Central",
+"note": "Transfer received",
+"amount": -906.22,
+"currency": "USD",
+"date": "2026-08-05T14:31"
+},
+{
+"id": "act-0619",
+"merchant": "Econet Airtime",
+"note": "Wallet top-up",
+"amount": -1330.38,
+"currency": "USD",
+"date": "2026-08-05T03:35"
+},
+{
+"id": "act-0068",
+"merchant": "TelOne",
+"note": "Online purchase",
+"amount": -504.39,
+"currency": "USD",
+"date": "2026-08-04T23:17"
+},
+{
+"id": "act-0400",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -2488.78,
+"currency": "USD",
+"date": "2026-08-04T16:09"
+},
+{
+"id": "act-0308",
+"merchant": "Econet Airtime",
+"note": "Card purchase",
+"amount": -448.48,
+"currency": "USD",
+"date": "2026-08-04T14:51"
+},
+{
+"id": "act-0396",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -1500.85,
+"currency": "USD",
+"date": "2026-08-04T10:50"
+},
+{
+"id": "act-0747",
+"merchant": "OK Supermarket",
+"note": "Transfer sent",
+"amount": -1457.29,
+"currency": "USD",
+"date": "2026-08-04T08:48"
+},
+{
+"id": "act-0356",
+"merchant": "National Railways of Zimbabwe",
+"note": "Airtime purchase",
+"amount": 124.4,
+"currency": "USD",
+"date": "2026-08-04T06:10"
+},
+{
+"id": "act-0156",
+"merchant": "Econet Airtime",
+"note": "Subscription payment",
+"amount": -208.51,
+"currency": "USD",
+"date": "2026-08-03T19:21"
+},
+{
+"id": "act-0929",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": -1640.46,
+"currency": "USD",
+"date": "2026-08-03T17:35"
+},
+{
+"id": "act-0082",
+"merchant": "OK Supermarket",
+"note": "Transfer received",
+"amount": -364.23,
+"currency": "USD",
+"date": "2026-08-03T15:16"
+},
+{
+"id": "act-0454",
+"merchant": "Baker's Inn",
+"note": "Wallet top-up",
+"amount": -1253.76,
+"currency": "USD",
+"date": "2026-08-03T14:55"
+},
+{
+"id": "act-0458",
+"merchant": "Rainbow Towers",
+"note": "Airtime purchase",
+"amount": -368.53,
+"currency": "USD",
+"date": "2026-08-03T07:38"
+},
+{
+"id": "act-0229",
+"merchant": "DStv Zimbabwe",
+"note": "Online purchase",
+"amount": -249.24,
+"currency": "USD",
+"date": "2026-08-02T10:42"
+},
+{
+"id": "act-0859",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": -1928.7,
+"currency": "USD",
+"date": "2026-08-02T03:27"
+},
+{
+"id": "act-0662",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": -2389.59,
+"currency": "USD",
+"date": "2026-08-01T22:32"
+},
+{
+"id": "act-0963",
+"merchant": "ZESA Prepaid",
+"note": "Bill payment",
+"amount": -2038.63,
+"currency": "USD",
+"date": "2026-08-01T17:39"
+},
+{
+"id": "act-0420",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer received",
+"amount": -1180.03,
+"currency": "USD",
+"date": "2026-08-01T16:00"
+},
+{
+"id": "act-0385",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -1479.88,
+"currency": "USD",
+"date": "2026-08-01T13:17"
+},
+{
+"id": "act-0761",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": -1621.81,
+"currency": "USD",
+"date": "2026-08-01T07:41"
+},
+{
+"id": "act-0955",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": -670.86,
+"currency": "USD",
+"date": "2026-07-31T20:31"
+},
+{
+"id": "act-0969",
+"merchant": "Shoprite Harare",
+"note": "Cash withdrawal",
+"amount": -398.92,
+"currency": "USD",
+"date": "2026-07-31T19:24"
+},
+{
+"id": "act-0423",
+"merchant": "Baker's Inn",
+"note": "Airtime purchase",
+"amount": -1566.42,
+"currency": "USD",
+"date": "2026-07-31T09:23"
+},
+{
+"id": "act-0441",
+"merchant": "OK Supermarket",
+"note": "Online purchase",
+"amount": -1997.65,
+"currency": "USD",
+"date": "2026-07-31T07:29"
+},
+{
+"id": "act-0403",
+"merchant": "Baker's Inn",
+"note": "Online purchase",
+"amount": -855.79,
+"currency": "USD",
+"date": "2026-07-31T06:37"
+},
+{
+"id": "act-0820",
+"merchant": "Harare City Council",
+"note": "Online purchase",
+"amount": -133.93,
+"currency": "USD",
+"date": "2026-07-31T06:32"
+},
+{
+"id": "act-0842",
+"merchant": "OK Supermarket",
+"note": "Wallet top-up",
+"amount": -592.85,
+"currency": "USD",
+"date": "2026-07-31T06:18"
+},
+{
+"id": "act-0295",
+"merchant": "TM Pick n Pay",
+"note": "Transfer received",
+"amount": -1305.32,
+"currency": "USD",
+"date": "2026-07-31T03:28"
+},
+{
+"id": "act-0088",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Card purchase",
+"amount": -1632.7,
+"currency": "USD",
+"date": "2026-07-30T21:23"
+},
+{
+"id": "act-0489",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Online purchase",
+"amount": -1326.44,
+"currency": "USD",
+"date": "2026-07-30T18:56"
+},
+{
+"id": "act-0821",
+"merchant": "OK Supermarket",
+"note": "Airtime purchase",
+"amount": -583.68,
+"currency": "USD",
+"date": "2026-07-30T18:51"
+},
+{
+"id": "act-0520",
+"merchant": "Baker's Inn",
+"note": "Airtime purchase",
+"amount": 1848.4,
+"currency": "USD",
+"date": "2026-07-30T08:23"
+},
+{
+"id": "act-0161",
+"merchant": "Shoprite Harare",
+"note": "Online purchase",
+"amount": -1834.61,
+"currency": "USD",
+"date": "2026-07-30T06:43"
+},
+{
+"id": "act-0378",
+"merchant": "City Parking",
+"note": "Refund",
+"amount": -2138.53,
+"currency": "USD",
+"date": "2026-07-29T21:55"
+},
+{
+"id": "act-0562",
+"merchant": "Baker's Inn",
+"note": "Card purchase",
+"amount": -2160.27,
+"currency": "USD",
+"date": "2026-07-29T21:20"
+},
+{
+"id": "act-0324",
+"merchant": "Harare International Airport",
+"note": "Transfer sent",
+"amount": -2449.72,
+"currency": "USD",
+"date": "2026-07-29T20:10"
+},
+{
+"id": "act-0714",
+"merchant": "Steward Bank Transfer",
+"note": "Refund",
+"amount": -1605.5,
+"currency": "USD",
+"date": "2026-07-29T17:12"
+},
+{
+"id": "act-0538",
+"merchant": "Harare International Airport",
+"note": "Bill payment",
+"amount": -2213.39,
+"currency": "USD",
+"date": "2026-07-29T16:30"
+},
+{
+"id": "act-0465",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Cash withdrawal",
+"amount": -2419.98,
+"currency": "USD",
+"date": "2026-07-29T12:28"
+},
+{
+"id": "act-0402",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Subscription payment",
+"amount": -1257.19,
+"currency": "USD",
+"date": "2026-07-29T10:40"
+},
+{
+"id": "act-0384",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -1540.37,
+"currency": "USD",
+"date": "2026-07-29T10:01"
+},
+{
+"id": "act-0015",
+"merchant": "Econet Airtime",
+"note": "Transfer sent",
+"amount": -1959.75,
+"currency": "USD",
+"date": "2026-07-29T01:37"
+},
+{
+"id": "act-0724",
+"merchant": "Zimpost",
+"note": "Refund",
+"amount": -229.15,
+"currency": "USD",
+"date": "2026-07-29T00:38"
+},
+{
+"id": "act-0260",
+"merchant": "TM Pick n Pay",
+"note": "Refund",
+"amount": -2096.92,
+"currency": "USD",
+"date": "2026-07-28T20:13"
+},
+{
+"id": "act-0133",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -1819.92,
+"currency": "USD",
+"date": "2026-07-28T16:08"
+},
+{
+"id": "act-0972",
+"merchant": "Fuel Depot",
+"note": "Airtime purchase",
+"amount": -875.59,
+"currency": "USD",
+"date": "2026-07-28T15:57"
+},
+{
+"id": "act-0201",
+"merchant": "OK Supermarket",
+"note": "Card purchase",
+"amount": -477.04,
+"currency": "USD",
+"date": "2026-07-28T13:56"
+},
+{
+"id": "act-0806",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": -438.78,
+"currency": "USD",
+"date": "2026-07-28T07:28"
+},
+{
+"id": "act-0553",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": -378.6,
+"currency": "USD",
+"date": "2026-07-28T06:58"
+},
+{
+"id": "act-0067",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Cash withdrawal",
+"amount": -1749.71,
+"currency": "USD",
+"date": "2026-07-28T00:16"
+},
+{
+"id": "act-0592",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": -433.73,
+"currency": "USD",
+"date": "2026-07-27T16:59"
+},
+{
+"id": "act-0041",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer received",
+"amount": -1771.52,
+"currency": "USD",
+"date": "2026-07-27T13:53"
+},
+{
+"id": "act-0573",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": -2359.97,
+"currency": "USD",
+"date": "2026-07-27T10:18"
+},
+{
+"id": "act-0926",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -1604.48,
+"currency": "USD",
+"date": "2026-07-27T09:06"
+},
+{
+"id": "act-0087",
+"merchant": "TelOne",
+"note": "Subscription payment",
+"amount": -1754.91,
+"currency": "USD",
+"date": "2026-07-27T08:14"
+},
+{
+"id": "act-0755",
+"merchant": "Fuel Depot",
+"note": "Wallet top-up",
+"amount": -1107.26,
+"currency": "USD",
+"date": "2026-07-27T05:06"
+},
+{
+"id": "act-0682",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer received",
+"amount": -2131.79,
+"currency": "USD",
+"date": "2026-07-27T02:11"
+},
+{
+"id": "act-0329",
+"merchant": "Rainbow Towers",
+"note": "Cash withdrawal",
+"amount": -461.54,
+"currency": "USD",
+"date": "2026-07-26T23:08"
+},
+{
+"id": "act-0921",
+"merchant": "Harare City Council",
+"note": "Wallet top-up",
+"amount": -463.32,
+"currency": "USD",
+"date": "2026-07-26T20:56"
+},
+{
+"id": "act-0288",
+"merchant": "TM Pick n Pay",
+"note": "Wallet top-up",
+"amount": -1267.51,
+"currency": "USD",
+"date": "2026-07-26T18:41"
+},
+{
+"id": "act-0266",
+"merchant": "National Railways of Zimbabwe",
+"note": "Transfer sent",
+"amount": -198.21,
+"currency": "USD",
+"date": "2026-07-26T17:37"
+},
+{
+"id": "act-0055",
+"merchant": "OK Supermarket",
+"note": "Transfer received",
+"amount": -1749.82,
+"currency": "USD",
+"date": "2026-07-26T15:21"
+},
+{
+"id": "act-0030",
+"merchant": "Baker's Inn",
+"note": "Wallet top-up",
+"amount": 638.5,
+"currency": "USD",
+"date": "2026-07-26T10:48"
+},
+{
+"id": "act-0484",
+"merchant": "Econet Airtime",
+"note": "Cash withdrawal",
+"amount": -396.2,
+"currency": "USD",
+"date": "2026-07-25T09:59"
+},
+{
+"id": "act-0146",
+"merchant": "Pharmacy Central",
+"note": "Subscription payment",
+"amount": -1500.43,
+"currency": "USD",
+"date": "2026-07-25T03:58"
+},
+{
+"id": "act-0957",
+"merchant": "National Railways of Zimbabwe",
+"note": "Wallet top-up",
+"amount": -2181.72,
+"currency": "USD",
+"date": "2026-07-25T00:54"
+},
+{
+"id": "act-0375",
+"merchant": "Shoprite Harare",
+"note": "Cash withdrawal",
+"amount": -42.73,
+"currency": "USD",
+"date": "2026-07-25T00:00"
+},
+{
+"id": "act-0613",
+"merchant": "ZESA Prepaid",
+"note": "Wallet top-up",
+"amount": -2414.26,
+"currency": "USD",
+"date": "2026-07-24T23:32"
+},
+{
+"id": "act-0155",
+"merchant": "TelOne",
+"note": "Transfer sent",
+"amount": -383.1,
+"currency": "USD",
+"date": "2026-07-24T17:24"
+},
+{
+"id": "act-0506",
+"merchant": "Zimnat Insurance",
+"note": "Subscription payment",
+"amount": -1698.3,
+"currency": "USD",
+"date": "2026-07-24T17:04"
+},
+{
+"id": "act-0056",
+"merchant": "TelOne",
+"note": "Airtime purchase",
+"amount": -2098.35,
+"currency": "USD",
+"date": "2026-07-24T15:59"
+},
+{
+"id": "act-0848",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Subscription payment",
+"amount": -2008.04,
+"currency": "USD",
+"date": "2026-07-24T01:34"
+},
+{
+"id": "act-0890",
+"merchant": "ZESA Prepaid",
+"note": "Cash withdrawal",
+"amount": 1213.83,
+"currency": "USD",
+"date": "2026-07-24T01:01"
+},
+{
+"id": "act-0143",
+"merchant": "National Railways of Zimbabwe",
+"note": "Bill payment",
+"amount": 2027.02,
+"currency": "USD",
+"date": "2026-07-23T17:39"
+},
+{
+"id": "act-0165",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer sent",
+"amount": -2386.03,
+"currency": "USD",
+"date": "2026-07-23T13:49"
+},
+{
+"id": "act-0341",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Card purchase",
+"amount": -1190.14,
+"currency": "USD",
+"date": "2026-07-23T13:31"
+},
+{
+"id": "act-0933",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": -223.44,
+"currency": "USD",
+"date": "2026-07-23T10:05"
+},
+{
+"id": "act-0652",
+"merchant": "Zimnat Insurance",
+"note": "Refund",
+"amount": -2062.62,
+"currency": "USD",
+"date": "2026-07-23T09:26"
+},
+{
+"id": "act-0478",
+"merchant": "Pharmacy Central",
+"note": "Bill payment",
+"amount": -590.05,
+"currency": "USD",
+"date": "2026-07-23T07:02"
+},
+{
+"id": "act-0306",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Card purchase",
+"amount": -1767.84,
+"currency": "USD",
+"date": "2026-07-23T04:23"
+},
+{
+"id": "act-0638",
+"merchant": "Zimnat Insurance",
+"note": "Bill payment",
+"amount": -1529.29,
+"currency": "USD",
+"date": "2026-07-22T21:17"
+},
+{
+"id": "act-0368",
+"merchant": "OK Supermarket",
+"note": "Transfer received",
+"amount": 1451.97,
+"currency": "USD",
+"date": "2026-07-22T20:42"
+},
+{
+"id": "act-0213",
+"merchant": "Baker's Inn",
+"note": "Refund",
+"amount": -1504.63,
+"currency": "USD",
+"date": "2026-07-22T19:42"
+},
+{
+"id": "act-0408",
+"merchant": "ZESA Prepaid",
+"note": "Airtime purchase",
+"amount": -1402.31,
+"currency": "USD",
+"date": "2026-07-22T14:26"
+},
+{
+"id": "act-0003",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": -1472.77,
+"currency": "USD",
+"date": "2026-07-22T04:46"
+},
+{
+"id": "act-0249",
+"merchant": "Harare City Council",
+"note": "Subscription payment",
+"amount": -320.91,
+"currency": "USD",
+"date": "2026-07-22T01:20"
+},
+{
+"id": "act-0345",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": -2017.31,
+"currency": "USD",
+"date": "2026-07-21T21:37"
+},
+{
+"id": "act-0463",
+"merchant": "Zimnat Insurance",
+"note": "Transfer sent",
+"amount": -347.48,
+"currency": "USD",
+"date": "2026-07-21T17:37"
+},
+{
+"id": "act-0748",
+"merchant": "OK Supermarket",
+"note": "Cash withdrawal",
+"amount": -2113.51,
+"currency": "USD",
+"date": "2026-07-21T11:29"
+},
+{
+"id": "act-0196",
+"merchant": "ZESA Prepaid",
+"note": "Bill payment",
+"amount": -2291.6,
+"currency": "USD",
+"date": "2026-07-21T00:05"
+},
+{
+"id": "act-0740",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -143.44,
+"currency": "USD",
+"date": "2026-07-20T22:30"
+},
+{
+"id": "act-0248",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": -1440.15,
+"currency": "USD",
+"date": "2026-07-20T21:53"
+},
+{
+"id": "act-0343",
+"merchant": "Fuel Depot",
+"note": "Cash withdrawal",
+"amount": -1517.5,
+"currency": "USD",
+"date": "2026-07-20T18:38"
+},
+{
+"id": "act-0205",
+"merchant": "Harare City Council",
+"note": "Subscription payment",
+"amount": -714.8,
+"currency": "USD",
+"date": "2026-07-20T15:29"
+},
+{
+"id": "act-0348",
+"merchant": "Zimpost",
+"note": "Transfer received",
+"amount": -783.64,
+"currency": "USD",
+"date": "2026-07-20T14:26"
+},
+{
+"id": "act-0935",
+"merchant": "Shoprite Harare",
+"note": "Online purchase",
+"amount": -932.91,
+"currency": "USD",
+"date": "2026-07-20T09:22"
+},
+{
+"id": "act-0109",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -1452.39,
+"currency": "USD",
+"date": "2026-07-20T03:13"
+},
+{
+"id": "act-0984",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": -166.93,
+"currency": "USD",
+"date": "2026-07-19T21:39"
+},
+{
+"id": "act-0418",
+"merchant": "Econet Airtime",
+"note": "Refund",
+"amount": -1448.29,
+"currency": "USD",
+"date": "2026-07-19T20:31"
+},
+{
+"id": "act-0708",
+"merchant": "Harare International Airport",
+"note": "Refund",
+"amount": 972.42,
+"currency": "USD",
+"date": "2026-07-18T22:46"
+},
+{
+"id": "act-0251",
+"merchant": "Harare City Council",
+"note": "Airtime purchase",
+"amount": -1885.12,
+"currency": "USD",
+"date": "2026-07-18T21:00"
+},
+{
+"id": "act-0586",
+"merchant": "Rainbow Towers",
+"note": "Subscription payment",
+"amount": -340.72,
+"currency": "USD",
+"date": "2026-07-18T19:35"
+},
+{
+"id": "act-0825",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Wallet top-up",
+"amount": -636.71,
+"currency": "USD",
+"date": "2026-07-18T13:40"
+},
+{
+"id": "act-0190",
+"merchant": "Baker's Inn",
+"note": "Cash withdrawal",
+"amount": -1190.88,
+"currency": "USD",
+"date": "2026-07-18T12:54"
+},
+{
+"id": "act-0410",
+"merchant": "Shoprite Harare",
+"note": "Wallet top-up",
+"amount": -1974.61,
+"currency": "USD",
+"date": "2026-07-18T10:54"
+},
+{
+"id": "act-0262",
+"merchant": "TelOne",
+"note": "Cash withdrawal",
+"amount": -1907.5,
+"currency": "USD",
+"date": "2026-07-18T09:22"
+},
+{
+"id": "act-0393",
+"merchant": "Zimnat Insurance",
+"note": "Cash withdrawal",
+"amount": -348.85,
+"currency": "USD",
+"date": "2026-07-18T06:32"
+},
+{
+"id": "act-0128",
+"merchant": "Pharmacy Central",
+"note": "Online purchase",
+"amount": -212.37,
+"currency": "USD",
+"date": "2026-07-17T21:13"
+},
+{
+"id": "act-0419",
+"merchant": "Shoprite Harare",
+"note": "Online purchase",
+"amount": -490.1,
+"currency": "USD",
+"date": "2026-07-17T20:35"
+},
+{
+"id": "act-0503",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": -441.87,
+"currency": "USD",
+"date": "2026-07-17T12:08"
+},
+{
+"id": "act-0784",
+"merchant": "Shoprite Harare",
+"note": "Transfer sent",
+"amount": -297.53,
+"currency": "USD",
+"date": "2026-07-17T04:40"
+},
+{
+"id": "act-0469",
+"merchant": "TM Pick n Pay",
+"note": "Online purchase",
+"amount": -642.38,
+"currency": "USD",
+"date": "2026-07-17T01:53"
+},
+{
+"id": "act-0952",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Subscription payment",
+"amount": -382.0,
+"currency": "USD",
+"date": "2026-07-17T00:00"
+},
+{
+"id": "act-0925",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": 2409.29,
+"currency": "USD",
+"date": "2026-07-16T23:15"
+},
+{
+"id": "act-0719",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -2159.61,
+"currency": "USD",
+"date": "2026-07-16T18:55"
+},
+{
+"id": "act-0215",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -2215.26,
+"currency": "USD",
+"date": "2026-07-16T15:23"
+},
+{
+"id": "act-0086",
+"merchant": "Shoprite Harare",
+"note": "Refund",
+"amount": -1281.36,
+"currency": "USD",
+"date": "2026-07-16T14:29"
+},
+{
+"id": "act-0770",
+"merchant": "Econet Airtime",
+"note": "Transfer sent",
+"amount": -495.82,
+"currency": "USD",
+"date": "2026-07-16T04:35"
+},
+{
+"id": "act-0975",
+"merchant": "Steward Bank Transfer",
+"note": "Transfer sent",
+"amount": -1276.83,
+"currency": "USD",
+"date": "2026-07-15T21:13"
+},
+{
+"id": "act-0267",
+"merchant": "OK Supermarket",
+"note": "Wallet top-up",
+"amount": -375.78,
+"currency": "USD",
+"date": "2026-07-15T19:58"
+},
+{
+"id": "act-0405",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -2473.45,
+"currency": "USD",
+"date": "2026-07-15T17:09"
+},
+{
+"id": "act-0855",
+"merchant": "Harare City Council",
+"note": "Subscription payment",
+"amount": -2431.84,
+"currency": "USD",
+"date": "2026-07-15T10:05"
+},
+{
+"id": "act-0540",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": -1170.07,
+"currency": "USD",
+"date": "2026-07-15T06:31"
+},
+{
+"id": "act-0949",
+"merchant": "TelOne",
+"note": "Transfer received",
+"amount": -2020.97,
+"currency": "USD",
+"date": "2026-07-15T03:14"
+},
+{
+"id": "act-0148",
+"merchant": "National Railways of Zimbabwe",
+"note": "Subscription payment",
+"amount": -2281.36,
+"currency": "USD",
+"date": "2026-07-15T02:54"
+},
+{
+"id": "act-0239",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Refund",
+"amount": 1779.64,
+"currency": "USD",
+"date": "2026-07-14T23:31"
+},
+{
+"id": "act-0966",
+"merchant": "DStv Zimbabwe",
+"note": "Wallet top-up",
+"amount": -1610.97,
+"currency": "USD",
+"date": "2026-07-14T15:15"
+},
+{
+"id": "act-0136",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": 1633.69,
+"currency": "USD",
+"date": "2026-07-14T11:12"
+},
+{
+"id": "act-0457",
+"merchant": "Steward Bank Transfer",
+"note": "Wallet top-up",
+"amount": -2412.94,
+"currency": "USD",
+"date": "2026-07-14T08:05"
+},
+{
+"id": "act-0078",
+"merchant": "National Railways of Zimbabwe",
+"note": "Refund",
+"amount": 2491.97,
+"currency": "USD",
+"date": "2026-07-14T07:21"
+},
+{
+"id": "act-0556",
+"merchant": "Pharmacy Central",
+"note": "Bill payment",
+"amount": -353.78,
+"currency": "USD",
+"date": "2026-07-14T03:11"
+},
+{
+"id": "act-0645",
+"merchant": "Econet Airtime",
+"note": "Airtime purchase",
+"amount": -533.88,
+"currency": "USD",
+"date": "2026-07-14T03:07"
+},
+{
+"id": "act-0188",
+"merchant": "Fuel Depot",
+"note": "Airtime purchase",
+"amount": -1286.71,
+"currency": "USD",
+"date": "2026-07-13T23:56"
+},
+{
+"id": "act-0909",
+"merchant": "City Parking",
+"note": "Bill payment",
+"amount": -1119.45,
+"currency": "USD",
+"date": "2026-07-13T04:21"
+},
+{
+"id": "act-0563",
+"merchant": "Harare International Airport",
+"note": "Online purchase",
+"amount": -977.89,
+"currency": "USD",
+"date": "2026-07-13T02:49"
+},
+{
+"id": "act-0686",
+"merchant": "TelOne",
+"note": "Online purchase",
+"amount": -1986.47,
+"currency": "USD",
+"date": "2026-07-13T01:50"
+},
+{
+"id": "act-0272",
+"merchant": "Harare City Council",
+"note": "Bill payment",
+"amount": -687.73,
+"currency": "USD",
+"date": "2026-07-13T01:47"
+},
+{
+"id": "act-0869",
+"merchant": "TelOne",
+"note": "Wallet top-up",
+"amount": 812.88,
+"currency": "USD",
+"date": "2026-07-13T01:42"
+},
+{
+"id": "act-0620",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": 1165.91,
+"currency": "USD",
+"date": "2026-07-12T10:55"
+},
+{
+"id": "act-0545",
+"merchant": "TelOne",
+"note": "Transfer received",
+"amount": -316.81,
+"currency": "USD",
+"date": "2026-07-12T02:49"
+},
+{
+"id": "act-0407",
+"merchant": "Harare International Airport",
+"note": "Online purchase",
+"amount": -2070.01,
+"currency": "USD",
+"date": "2026-07-12T02:22"
+},
+{
+"id": "act-0977",
+"merchant": "ZESA Prepaid",
+"note": "Airtime purchase",
+"amount": -1311.39,
+"currency": "USD",
+"date": "2026-07-12T00:59"
+},
+{
+"id": "act-0793",
+"merchant": "DStv Zimbabwe",
+"note": "Cash withdrawal",
+"amount": -182.05,
+"currency": "USD",
+"date": "2026-07-11T23:42"
+},
+{
+"id": "act-0435",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": 2294.76,
+"currency": "USD",
+"date": "2026-07-11T20:44"
+},
+{
+"id": "act-0360",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": -867.26,
+"currency": "USD",
+"date": "2026-07-11T20:06"
+},
+{
+"id": "act-0991",
+"merchant": "Econet Airtime",
+"note": "Transfer sent",
+"amount": -1678.76,
+"currency": "USD",
+"date": "2026-07-11T15:34"
+},
+{
+"id": "act-0122",
+"merchant": "Harare City Council",
+"note": "Subscription payment",
+"amount": -411.84,
+"currency": "USD",
+"date": "2026-07-11T14:16"
+},
+{
+"id": "act-0119",
+"merchant": "TM Pick n Pay",
+"note": "Bill payment",
+"amount": -2034.93,
+"currency": "USD",
+"date": "2026-07-11T14:02"
+},
+{
+"id": "act-0026",
+"merchant": "Econet Airtime",
+"note": "Transfer received",
+"amount": 1149.95,
+"currency": "USD",
+"date": "2026-07-11T06:53"
+},
+{
+"id": "act-0442",
+"merchant": "Fuel Depot",
+"note": "Refund",
+"amount": -1647.27,
+"currency": "USD",
+"date": "2026-07-11T02:56"
+},
+{
+"id": "act-0625",
+"merchant": "Baker's Inn",
+"note": "Transfer received",
+"amount": -1880.17,
+"currency": "USD",
+"date": "2026-07-10T21:53"
+},
+{
+"id": "act-0997",
+"merchant": "Baker's Inn",
+"note": "Card purchase",
+"amount": -1140.96,
+"currency": "USD",
+"date": "2026-07-10T16:58"
+},
+{
+"id": "act-0703",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Wallet top-up",
+"amount": -1899.91,
+"currency": "USD",
+"date": "2026-07-10T14:22"
+},
+{
+"id": "act-0689",
+"merchant": "ZESA Prepaid",
+"note": "Card purchase",
+"amount": -1018.86,
+"currency": "USD",
+"date": "2026-07-10T04:04"
+},
+{
+"id": "act-0037",
+"merchant": "Rainbow Towers",
+"note": "Cash withdrawal",
+"amount": 696.71,
+"currency": "USD",
+"date": "2026-07-10T01:42"
+},
+{
+"id": "act-0335",
+"merchant": "Harare City Council",
+"note": "Airtime purchase",
+"amount": -351.64,
+"currency": "USD",
+"date": "2026-07-10T01:13"
+},
+{
+"id": "act-0773",
+"merchant": "TM Pick n Pay",
+"note": "Bill payment",
+"amount": -359.65,
+"currency": "USD",
+"date": "2026-07-09T22:21"
+},
+{
+"id": "act-0982",
+"merchant": "TelOne",
+"note": "Online purchase",
+"amount": 2153.01,
+"currency": "USD",
+"date": "2026-07-09T15:21"
+},
+{
+"id": "act-0077",
+"merchant": "TM Pick n Pay",
+"note": "Cash withdrawal",
+"amount": -2406.59,
+"currency": "USD",
+"date": "2026-07-09T13:52"
+},
+{
+"id": "act-0609",
+"merchant": "Zimpost",
+"note": "Subscription payment",
+"amount": -1052.11,
+"currency": "USD",
+"date": "2026-07-09T13:43"
+},
+{
+"id": "act-0630",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": -2025.63,
+"currency": "USD",
+"date": "2026-07-09T06:18"
+},
+{
+"id": "act-0422",
+"merchant": "DStv Zimbabwe",
+"note": "Subscription payment",
+"amount": -960.4,
+"currency": "USD",
+"date": "2026-07-09T04:53"
+},
+{
+"id": "act-0583",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": 1494.15,
+"currency": "USD",
+"date": "2026-07-09T04:51"
+},
+{
+"id": "act-0399",
+"merchant": "OK Supermarket",
+"note": "Bill payment",
+"amount": -1558.12,
+"currency": "USD",
+"date": "2026-07-09T02:54"
+},
+{
+"id": "act-0838",
+"merchant": "Shoprite Harare",
+"note": "Card purchase",
+"amount": -490.18,
+"currency": "USD",
+"date": "2026-07-09T01:25"
+},
+{
+"id": "act-0488",
+"merchant": "Fuel Depot",
+"note": "Online purchase",
+"amount": 1838.72,
+"currency": "USD",
+"date": "2026-07-08T21:13"
+},
+{
+"id": "act-0100",
+"merchant": "OK Supermarket",
+"note": "Refund",
+"amount": -1137.95,
+"currency": "USD",
+"date": "2026-07-08T10:15"
+},
+{
+"id": "act-0214",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": -852.86,
+"currency": "USD",
+"date": "2026-07-08T07:07"
+},
+{
+"id": "act-0672",
+"merchant": "Zimnat Insurance",
+"note": "Wallet top-up",
+"amount": -2233.36,
+"currency": "USD",
+"date": "2026-07-07T22:19"
+},
+{
+"id": "act-0089",
+"merchant": "ZESA Prepaid",
+"note": "Bill payment",
+"amount": -1686.42,
+"currency": "USD",
+"date": "2026-07-07T18:49"
+},
+{
+"id": "act-0135",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": -1725.51,
+"currency": "USD",
+"date": "2026-07-07T16:34"
+},
+{
+"id": "act-0920",
+"merchant": "Zimnat Insurance",
+"note": "Wallet top-up",
+"amount": -301.19,
+"currency": "USD",
+"date": "2026-07-07T08:40"
+},
+{
+"id": "act-0412",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": -1170.08,
+"currency": "USD",
+"date": "2026-07-07T07:11"
+},
+{
+"id": "act-0172",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Refund",
+"amount": -1699.28,
+"currency": "USD",
+"date": "2026-07-06T21:02"
+},
+{
+"id": "act-0103",
+"merchant": "Harare City Council",
+"note": "Refund",
+"amount": -2312.64,
+"currency": "USD",
+"date": "2026-07-06T18:24"
+},
+{
+"id": "act-0094",
+"merchant": "DStv Zimbabwe",
+"note": "Airtime purchase",
+"amount": -1479.91,
+"currency": "USD",
+"date": "2026-07-06T15:16"
+},
+{
+"id": "act-0083",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": -1089.05,
+"currency": "USD",
+"date": "2026-07-06T08:34"
+},
+{
+"id": "act-0493",
+"merchant": "Rainbow Towers",
+"note": "Wallet top-up",
+"amount": -278.47,
+"currency": "USD",
+"date": "2026-07-06T07:40"
+},
+{
+"id": "act-0031",
+"merchant": "ZESA Prepaid",
+"note": "Wallet top-up",
+"amount": -930.26,
+"currency": "USD",
+"date": "2026-07-05T23:05"
+},
+{
+"id": "act-0277",
+"merchant": "Zimnat Insurance",
+"note": "Transfer sent",
+"amount": -1453.83,
+"currency": "USD",
+"date": "2026-07-05T20:09"
+},
+{
+"id": "act-0017",
+"merchant": "DStv Zimbabwe",
+"note": "Cash withdrawal",
+"amount": -1010.14,
+"currency": "USD",
+"date": "2026-07-05T14:27"
+},
+{
+"id": "act-0911",
+"merchant": "TM Pick n Pay",
+"note": "Bill payment",
+"amount": -245.07,
+"currency": "USD",
+"date": "2026-07-05T12:54"
+},
+{
+"id": "act-0366",
+"merchant": "Pharmacy Central",
+"note": "Transfer received",
+"amount": -1223.1,
+"currency": "USD",
+"date": "2026-07-05T02:12"
+},
+{
+"id": "act-0091",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": 662.81,
+"currency": "USD",
+"date": "2026-07-04T20:59"
+},
+{
+"id": "act-0130",
+"merchant": "TM Pick n Pay",
+"note": "Bill payment",
+"amount": -2001.94,
+"currency": "USD",
+"date": "2026-07-04T18:27"
+},
+{
+"id": "act-0058",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -2287.83,
+"currency": "USD",
+"date": "2026-07-04T17:46"
+},
+{
+"id": "act-0336",
+"merchant": "Zimnat Insurance",
+"note": "Transfer received",
+"amount": -1841.59,
+"currency": "USD",
+"date": "2026-07-04T15:12"
+},
+{
+"id": "act-0310",
+"merchant": "ZESA Prepaid",
+"note": "Transfer sent",
+"amount": -1077.27,
+"currency": "USD",
+"date": "2026-07-04T09:05"
+},
+{
+"id": "act-0344",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Refund",
+"amount": -2451.45,
+"currency": "USD",
+"date": "2026-07-04T05:58"
+},
+{
+"id": "act-0683",
+"merchant": "OK Supermarket",
+"note": "Airtime purchase",
+"amount": -1447.47,
+"currency": "USD",
+"date": "2026-07-04T05:19"
+},
+{
+"id": "act-0141",
+"merchant": "TM Pick n Pay",
+"note": "Cash withdrawal",
+"amount": 1090.68,
+"currency": "USD",
+"date": "2026-07-04T04:45"
+},
+{
+"id": "act-0246",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -362.2,
+"currency": "USD",
+"date": "2026-07-04T02:16"
+},
+{
+"id": "act-0552",
+"merchant": "TelOne",
+"note": "Bill payment",
+"amount": -1717.98,
+"currency": "USD",
+"date": "2026-07-03T21:58"
+},
+{
+"id": "act-0258",
+"merchant": "ZESA Prepaid",
+"note": "Transfer received",
+"amount": -1352.54,
+"currency": "USD",
+"date": "2026-07-03T18:44"
+},
+{
+"id": "act-0193",
+"merchant": "Fuel Depot",
+"note": "Wallet top-up",
+"amount": -401.63,
+"currency": "USD",
+"date": "2026-07-03T11:56"
+},
+{
+"id": "act-0079",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": -2353.47,
+"currency": "USD",
+"date": "2026-07-03T08:32"
+},
+{
+"id": "act-0543",
+"merchant": "Econet Airtime",
+"note": "Subscription payment",
+"amount": -1405.31,
+"currency": "USD",
+"date": "2026-07-03T07:24"
+},
+{
+"id": "act-0654",
+"merchant": "Shoprite Harare",
+"note": "Wallet top-up",
+"amount": -771.08,
+"currency": "USD",
+"date": "2026-07-03T06:25"
+},
+{
+"id": "act-0305",
+"merchant": "Shoprite Harare",
+"note": "Airtime purchase",
+"amount": -1859.41,
+"currency": "USD",
+"date": "2026-07-03T06:08"
+},
+{
+"id": "act-0382",
+"merchant": "ZESA Prepaid",
+"note": "Wallet top-up",
+"amount": -603.81,
+"currency": "USD",
+"date": "2026-07-03T01:43"
+},
+{
+"id": "act-0380",
+"merchant": "Shoprite Harare",
+"note": "Transfer sent",
+"amount": -1063.91,
+"currency": "USD",
+"date": "2026-07-02T21:57"
+},
+{
+"id": "act-0990",
+"merchant": "OK Supermarket",
+"note": "Transfer received",
+"amount": -1092.6,
+"currency": "USD",
+"date": "2026-07-02T21:16"
+},
+{
+"id": "act-0851",
+"merchant": "National Railways of Zimbabwe",
+"note": "Online purchase",
+"amount": -943.28,
+"currency": "USD",
+"date": "2026-07-02T16:52"
+},
+{
+"id": "act-0311",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": -1471.83,
+"currency": "USD",
+"date": "2026-07-02T02:27"
+},
+{
+"id": "act-0278",
+"merchant": "Rainbow Towers",
+"note": "Refund",
+"amount": -173.85,
+"currency": "USD",
+"date": "2026-07-01T23:27"
+},
+{
+"id": "act-0696",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": -1889.6,
+"currency": "USD",
+"date": "2026-07-01T22:30"
+},
+{
+"id": "act-0363",
+"merchant": "Econet Airtime",
+"note": "Online purchase",
+"amount": -1945.23,
+"currency": "USD",
+"date": "2026-07-01T21:02"
+},
+{
+"id": "act-0571",
+"merchant": "Pharmacy Central",
+"note": "Bill payment",
+"amount": -783.93,
+"currency": "USD",
+"date": "2026-06-30T22:56"
+},
+{
+"id": "act-0616",
+"merchant": "Zimpost",
+"note": "Transfer sent",
+"amount": 1736.14,
+"currency": "USD",
+"date": "2026-06-30T21:38"
+},
+{
+"id": "act-0971",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Cash withdrawal",
+"amount": 1808.35,
+"currency": "USD",
+"date": "2026-06-30T19:53"
+},
+{
+"id": "act-0897",
+"merchant": "National Railways of Zimbabwe",
+"note": "Transfer sent",
+"amount": -1164.82,
+"currency": "USD",
+"date": "2026-06-30T15:03"
+},
+{
+"id": "act-0413",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Refund",
+"amount": -905.81,
+"currency": "USD",
+"date": "2026-06-30T14:54"
+},
+{
+"id": "act-0611",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Subscription payment",
+"amount": -273.37,
+"currency": "USD",
+"date": "2026-06-30T14:09"
+},
+{
+"id": "act-0415",
+"merchant": "Harare International Airport",
+"note": "Wallet top-up",
+"amount": -2057.41,
+"currency": "USD",
+"date": "2026-06-30T12:38"
+},
+{
+"id": "act-0937",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": 89.21,
+"currency": "USD",
+"date": "2026-06-30T10:15"
+},
+{
+"id": "act-0715",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Online purchase",
+"amount": -470.0,
+"currency": "USD",
+"date": "2026-06-30T06:44"
+},
+{
+"id": "act-0289",
+"merchant": "Steward Bank Transfer",
+"note": "Airtime purchase",
+"amount": -415.89,
+"currency": "USD",
+"date": "2026-06-30T02:31"
+},
+{
+"id": "act-0080",
+"merchant": "Econet Airtime",
+"note": "Bill payment",
+"amount": 2009.03,
+"currency": "USD",
+"date": "2026-06-29T23:20"
+},
+{
+"id": "act-0998",
+"merchant": "Baker's Inn",
+"note": "Wallet top-up",
+"amount": -415.8,
+"currency": "USD",
+"date": "2026-06-29T19:28"
+},
+{
+"id": "act-0029",
+"merchant": "Zimnat Insurance",
+"note": "Transfer sent",
+"amount": -1349.32,
+"currency": "USD",
+"date": "2026-06-29T16:47"
+},
+{
+"id": "act-0675",
+"merchant": "Pharmacy Central",
+"note": "Online purchase",
+"amount": -2361.1,
+"currency": "USD",
+"date": "2026-06-29T12:32"
+},
+{
+"id": "act-0207",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Card purchase",
+"amount": -744.01,
+"currency": "USD",
+"date": "2026-06-29T06:27"
+},
+{
+"id": "act-0679",
+"merchant": "Baker's Inn",
+"note": "Transfer sent",
+"amount": 941.91,
+"currency": "USD",
+"date": "2026-06-29T03:25"
+},
+{
+"id": "act-0151",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -831.6,
+"currency": "USD",
+"date": "2026-06-28T19:05"
+},
+{
+"id": "act-0371",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -368.39,
+"currency": "USD",
+"date": "2026-06-28T16:49"
+},
+{
+"id": "act-0340",
+"merchant": "National Railways of Zimbabwe",
+"note": "Subscription payment",
+"amount": -1784.85,
+"currency": "USD",
+"date": "2026-06-28T12:55"
+},
+{
+"id": "act-0980",
+"merchant": "Shoprite Harare",
+"note": "Subscription payment",
+"amount": -98.17,
+"currency": "USD",
+"date": "2026-06-28T11:19"
+},
+{
+"id": "act-0144",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -742.94,
+"currency": "USD",
+"date": "2026-06-28T05:05"
+},
+{
+"id": "act-0791",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Transfer sent",
+"amount": -1466.94,
+"currency": "USD",
+"date": "2026-06-28T02:48"
+},
+{
+"id": "act-0370",
+"merchant": "TelOne",
+"note": "Airtime purchase",
+"amount": 2002.6,
+"currency": "USD",
+"date": "2026-06-27T22:31"
+},
+{
+"id": "act-0107",
+"merchant": "Shoprite Harare",
+"note": "Wallet top-up",
+"amount": -1811.89,
+"currency": "USD",
+"date": "2026-06-27T20:32"
+},
+{
+"id": "act-0131",
+"merchant": "Harare International Airport",
+"note": "Airtime purchase",
+"amount": -1535.9,
+"currency": "USD",
+"date": "2026-06-27T12:55"
+},
+{
+"id": "act-0964",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": -467.93,
+"currency": "USD",
+"date": "2026-06-27T12:01"
+},
+{
+"id": "act-0768",
+"merchant": "Harare International Airport",
+"note": "Bill payment",
+"amount": -1231.47,
+"currency": "USD",
+"date": "2026-06-27T11:12"
+},
+{
+"id": "act-0627",
+"merchant": "Rainbow Towers",
+"note": "Wallet top-up",
+"amount": -121.5,
+"currency": "USD",
+"date": "2026-06-27T07:52"
+},
+{
+"id": "act-0737",
+"merchant": "Shoprite Harare",
+"note": "Cash withdrawal",
+"amount": -1773.1,
+"currency": "USD",
+"date": "2026-06-27T05:21"
+},
+{
+"id": "act-0529",
+"merchant": "Zimpost",
+"note": "Airtime purchase",
+"amount": 437.54,
+"currency": "USD",
+"date": "2026-06-27T01:04"
+},
+{
+"id": "act-0483",
+"merchant": "Steward Bank Transfer",
+"note": "Cash withdrawal",
+"amount": -966.9,
+"currency": "USD",
+"date": "2026-06-26T23:11"
+},
+{
+"id": "act-0871",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": 1426.25,
+"currency": "USD",
+"date": "2026-06-26T22:45"
+},
+{
+"id": "act-0776",
+"merchant": "Pharmacy Central",
+"note": "Refund",
+"amount": -237.94,
+"currency": "USD",
+"date": "2026-06-26T21:47"
+},
+{
+"id": "act-0430",
+"merchant": "Harare International Airport",
+"note": "Refund",
+"amount": -1473.65,
+"currency": "USD",
+"date": "2026-06-26T10:34"
+},
+{
+"id": "act-0525",
+"merchant": "Pharmacy Central",
+"note": "Wallet top-up",
+"amount": -1678.29,
+"currency": "USD",
+"date": "2026-06-26T00:51"
+},
+{
+"id": "act-0882",
+"merchant": "Harare International Airport",
+"note": "Subscription payment",
+"amount": -2431.85,
+"currency": "USD",
+"date": "2026-06-25T22:27"
+},
+{
+"id": "act-0601",
+"merchant": "Steward Bank Transfer",
+"note": "Subscription payment",
+"amount": -421.9,
+"currency": "USD",
+"date": "2026-06-25T22:02"
+},
+{
+"id": "act-0162",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Transfer received",
+"amount": -2388.62,
+"currency": "USD",
+"date": "2026-06-25T19:07"
+},
+{
+"id": "act-0261",
+"merchant": "National Railways of Zimbabwe",
+"note": "Bill payment",
+"amount": -491.23,
+"currency": "USD",
+"date": "2026-06-25T13:37"
+},
+{
+"id": "act-0796",
+"merchant": "Zimnat Insurance",
+"note": "Transfer sent",
+"amount": -499.23,
+"currency": "USD",
+"date": "2026-06-25T13:11"
+},
+{
+"id": "act-0287",
+"merchant": "Zimnat Insurance",
+"note": "Bill payment",
+"amount": -1621.83,
+"currency": "USD",
+"date": "2026-06-25T09:04"
+},
+{
+"id": "act-0294",
+"merchant": "TM Pick n Pay",
+"note": "Subscription payment",
+"amount": 499.13,
+"currency": "USD",
+"date": "2026-06-25T07:28"
+},
+{
+"id": "act-0140",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Cash withdrawal",
+"amount": -1699.43,
+"currency": "USD",
+"date": "2026-06-25T06:01"
+},
+{
+"id": "act-0271",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -69.43,
+"currency": "USD",
+"date": "2026-06-25T00:27"
+},
+{
+"id": "act-0250",
+"merchant": "Zimnat Insurance",
+"note": "Card purchase",
+"amount": -292.1,
+"currency": "USD",
+"date": "2026-06-24T18:22"
+},
+{
+"id": "act-0992",
+"merchant": "Fuel Depot",
+"note": "Bill payment",
+"amount": -1564.59,
+"currency": "USD",
+"date": "2026-06-24T17:21"
+},
+{
+"id": "act-0581",
+"merchant": "Zimpost",
+"note": "Cash withdrawal",
+"amount": -1239.39,
+"currency": "USD",
+"date": "2026-06-24T13:53"
+},
+{
+"id": "act-0936",
+"merchant": "Rainbow Towers",
+"note": "Cash withdrawal",
+"amount": 2221.34,
+"currency": "USD",
+"date": "2026-06-24T02:43"
+},
+{
+"id": "act-0244",
+"merchant": "Econet Airtime",
+"note": "Refund",
+"amount": -1089.12,
+"currency": "USD",
+"date": "2026-06-24T00:37"
+},
+{
+"id": "act-0479",
+"merchant": "ZESA Prepaid",
+"note": "Transfer sent",
+"amount": -1499.74,
+"currency": "USD",
+"date": "2026-06-24T00:17"
+},
+{
+"id": "act-0509",
+"merchant": "Zimpost",
+"note": "Bill payment",
+"amount": 903.36,
+"currency": "USD",
+"date": "2026-06-23T21:40"
+},
+{
+"id": "act-0706",
+"merchant": "Baker's Inn",
+"note": "Wallet top-up",
+"amount": -2302.47,
+"currency": "USD",
+"date": "2026-06-23T13:12"
+},
+{
+"id": "act-0593",
+"merchant": "Baker's Inn",
+"note": "Airtime purchase",
+"amount": -555.12,
+"currency": "USD",
+"date": "2026-06-23T03:50"
+},
+{
+"id": "act-0045",
+"merchant": "OK Supermarket",
+"note": "Airtime purchase",
+"amount": -193.54,
+"currency": "USD",
+"date": "2026-06-22T16:44"
+},
+{
+"id": "act-0794",
+"merchant": "TelOne",
+"note": "Card purchase",
+"amount": -1191.84,
+"currency": "USD",
+"date": "2026-06-22T16:36"
+},
+{
+"id": "act-0559",
+"merchant": "OK Supermarket",
+"note": "Cash withdrawal",
+"amount": -173.51,
+"currency": "USD",
+"date": "2026-06-22T09:35"
+},
+{
+"id": "act-0197",
+"merchant": "OK Supermarket",
+"note": "Subscription payment",
+"amount": -923.31,
+"currency": "USD",
+"date": "2026-06-22T04:47"
+},
+{
+"id": "act-0994",
+"merchant": "TM Pick n Pay",
+"note": "Transfer received",
+"amount": -1623.96,
+"currency": "USD",
+"date": "2026-06-22T03:46"
+},
+{
+"id": "act-0142",
+"merchant": "OK Supermarket",
+"note": "Wallet top-up",
+"amount": -1007.04,
+"currency": "USD",
+"date": "2026-06-21T21:13"
+},
+{
+"id": "act-0934",
+"merchant": "Zimnat Insurance",
+"note": "Subscription payment",
+"amount": -1635.3,
+"currency": "USD",
+"date": "2026-06-21T11:33"
+},
+{
+"id": "act-0217",
+"merchant": "City Parking",
+"note": "Airtime purchase",
+"amount": -1339.7,
+"currency": "USD",
+"date": "2026-06-21T07:48"
+},
+{
+"id": "act-0426",
+"merchant": "Rainbow Towers",
+"note": "Online purchase",
+"amount": -980.09,
+"currency": "USD",
+"date": "2026-06-21T00:36"
+},
+{
+"id": "act-0739",
+"merchant": "Zimpost",
+"note": "Transfer received",
+"amount": 480.88,
+"currency": "USD",
+"date": "2026-06-20T21:43"
+},
+{
+"id": "act-0570",
+"merchant": "City Parking",
+"note": "Cash withdrawal",
+"amount": -1533.69,
+"currency": "USD",
+"date": "2026-06-20T18:18"
+},
+{
+"id": "act-0603",
+"merchant": "Baker's Inn",
+"note": "Bill payment",
+"amount": 392.47,
+"currency": "USD",
+"date": "2026-06-20T17:56"
+},
+{
+"id": "act-0635",
+"merchant": "Zimnat Insurance",
+"note": "Airtime purchase",
+"amount": -1083.48,
+"currency": "USD",
+"date": "2026-06-20T12:41"
+},
+{
+"id": "act-0206",
+"merchant": "City Parking",
+"note": "Refund",
+"amount": -717.59,
+"currency": "USD",
+"date": "2026-06-20T11:53"
+},
+{
+"id": "act-0670",
+"merchant": "TelOne",
+"note": "Transfer sent",
+"amount": -1083.24,
+"currency": "USD",
+"date": "2026-06-20T10:51"
+},
+{
+"id": "act-0566",
+"merchant": "Shoprite Harare",
+"note": "Subscription payment",
+"amount": -706.88,
+"currency": "USD",
+"date": "2026-06-20T04:59"
+},
+{
+"id": "act-0647",
+"merchant": "Zimpost",
+"note": "Card purchase",
+"amount": -491.64,
+"currency": "USD",
+"date": "2026-06-19T23:53"
+},
+{
+"id": "act-0303",
+"merchant": "Pharmacy Central",
+"note": "Online purchase",
+"amount": -391.93,
+"currency": "USD",
+"date": "2026-06-19T09:52"
+},
+{
+"id": "act-0899",
+"merchant": "OK Supermarket",
+"note": "Transfer received",
+"amount": -2156.68,
+"currency": "USD",
+"date": "2026-06-19T04:17"
+},
+{
+"id": "act-0732",
+"merchant": "Shoprite Harare",
+"note": "Bill payment",
+"amount": 1082.64,
+"currency": "USD",
+"date": "2026-06-19T01:26"
+},
+{
+"id": "act-0076",
+"merchant": "ZESA Prepaid",
+"note": "Cash withdrawal",
+"amount": -462.57,
+"currency": "USD",
+"date": "2026-06-18T13:31"
+},
+{
+"id": "act-0722",
+"merchant": "Steward Bank Transfer",
+"note": "Card purchase",
+"amount": -29.57,
+"currency": "USD",
+"date": "2026-06-18T12:42"
+},
+{
+"id": "act-0411",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Online purchase",
+"amount": -583.46,
+"currency": "USD",
+"date": "2026-06-18T07:25"
+},
+{
+"id": "act-0615",
+"merchant": "Harare City Council",
+"note": "Wallet top-up",
+"amount": -1757.45,
+"currency": "USD",
+"date": "2026-06-18T04:27"
+},
+{
+"id": "act-0803",
+"merchant": "Baker's Inn",
+"note": "Transfer received",
+"amount": 205.8,
+"currency": "USD",
+"date": "2026-06-18T01:54"
+},
+{
+"id": "act-0354",
+"merchant": "Rainbow Towers",
+"note": "Bill payment",
+"amount": -792.55,
+"currency": "USD",
+"date": "2026-06-17T10:46"
+},
+{
+"id": "act-0690",
+"merchant": "DStv Zimbabwe",
+"note": "Bill payment",
+"amount": -272.09,
+"currency": "USD",
+"date": "2026-06-17T09:20"
+},
+{
+"id": "act-0900",
+"merchant": "Shoprite Harare",
+"note": "Bill payment",
+"amount": -1205.7,
+"currency": "USD",
+"date": "2026-06-17T01:53"
+},
+{
+"id": "act-0549",
+"merchant": "Rainbow Towers",
+"note": "Wallet top-up",
+"amount": 2405.78,
+"currency": "USD",
+"date": "2026-06-17T00:10"
+},
+{
+"id": "act-0042",
+"merchant": "DStv Zimbabwe",
+"note": "Transfer received",
+"amount": -1625.17,
+"currency": "USD",
+"date": "2026-06-16T22:40"
+},
+{
+"id": "act-0600",
+"merchant": "City Parking",
+"note": "Refund",
+"amount": -2040.87,
+"currency": "USD",
+"date": "2026-06-16T19:48"
+},
+{
+"id": "act-0767",
+"merchant": "OK Supermarket",
+"note": "Airtime purchase",
+"amount": -797.29,
+"currency": "USD",
+"date": "2026-06-16T17:08"
+},
+{
+"id": "act-0898",
+"merchant": "Pharmacy Central",
+"note": "Transfer sent",
+"amount": -893.09,
+"currency": "USD",
+"date": "2026-06-16T15:41"
+},
+{
+"id": "act-0473",
+"merchant": "DStv Zimbabwe",
+"note": "Online purchase",
+"amount": -2117.28,
+"currency": "USD",
+"date": "2026-06-16T13:56"
+},
+{
+"id": "act-0760",
+"merchant": "Fuel Depot",
+"note": "Wallet top-up",
+"amount": -70.61,
+"currency": "USD",
+"date": "2026-06-16T12:12"
+},
+{
+"id": "act-0326",
+"merchant": "OK Supermarket",
+"note": "Cash withdrawal",
+"amount": -747.46,
+"currency": "USD",
+"date": "2026-06-16T09:29"
+},
+{
+"id": "act-0879",
+"merchant": "Steward Bank Transfer",
+"note": "Online purchase",
+"amount": -864.5,
+"currency": "USD",
+"date": "2026-06-16T07:47"
+},
+{
+"id": "act-0112",
+"merchant": "Tinotenda Caf\u00e9",
+"note": "Wallet top-up",
+"amount": -1900.95,
+"currency": "USD",
+"date": "2026-06-16T07:22"
+},
+{
+"id": "act-0614",
+"merchant": "Zimbabwe Revenue Authority",
+"note": "Online purchase",
+"amount": -1718.47,
+"currency": "USD",
+"date": "2026-06-16T05:11"
+},
+{
+"id": "act-0857",
+"merchant": "ZESA Prepaid",
+"note": "Cash withdrawal",
+"amount": -1889.46,
+"currency": "USD",
+"date": "2026-06-16T02:19"
+},
+{
+"id": "act-0519",
+"merchant": "City Parking",
+"note": "Wallet top-up",
+"amount": -2031.45,
+"currency": "USD",
+"date": "2026-06-15T17:05"
+},
+{
+"id": "act-0232",
+"merchant": "Rainbow Towers",
+"note": "Cash withdrawal",
+"amount": -2133.21,
+"currency": "USD",
+"date": "2026-06-15T16:55"
+},
+{
+"id": "act-0938",
+"merchant": "DStv Zimbabwe",
+"note": "Subscription payment",
+"amount": -1811.59,
+"currency": "USD",
+"date": "2026-06-15T16:06"
+}
+]

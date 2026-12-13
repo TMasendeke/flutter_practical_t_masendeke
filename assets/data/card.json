@@ -1,0 +1,12 @@
+{
+  "id": "card-001",
+  "brand": "Visa",
+  "holderName": "TINASHE MOYO",
+  "last4": "4242",
+  "expiryMonth": 9,
+  "expiryYear": 2029,
+  "status": "active",
+  "eligibleForWallet": true,
+  "pan": "4242 4242 4242 4242",
+  "cvv": "123"
+}

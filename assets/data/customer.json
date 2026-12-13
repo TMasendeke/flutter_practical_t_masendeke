@@ -1,0 +1,12 @@
+{
+  "id": "cust-001",
+  "fullName": "Tinashe Moyo",
+  "firstName": "Tinashe",
+  "email": "tinashe.moyo@example.com",
+  "phone": "+263 71 234 5678",
+  "country": "Zimbabwe",
+  "city": "Harare",
+  "balance": 21486.35,
+  "currency": "USD",
+  "accountNumberMasked": "•••• 4821"
+}

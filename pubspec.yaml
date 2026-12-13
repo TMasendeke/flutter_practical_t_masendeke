@@ -1,0 +1,44 @@
+name: flutter_practical_t_masendeke
+description: "flutter practical T Masendeke — dashboard, card, wallet and identity verification"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  mcf_ui:
+    path: packages/mcf_ui
+  shared_preferences: ^2.5.3
+  local_auth: ^2.3.0
+  permission_handler: ^11.3.1
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  path_provider: ^2.1.5
+  flutter_secure_storage: ^9.2.4
+  encrypt: ^5.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/customer.json
+    - assets/data/card.json
+    - assets/data/activity.json
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
